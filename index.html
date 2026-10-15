@@ -166,17 +166,12 @@
   /* 장면 갤러리 */
   .gallery{margin:-30px -30px 24px;background:var(--paper);border-bottom:1px solid var(--line);}
   .gallery[hidden]{display:none;}
-  .g-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:1px solid var(--line);background:var(--page);}
-  .g-tabs{display:flex;gap:4px;}
-  .g-tab{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--muted);cursor:pointer;}
-  .g-tab.on{background:var(--ink);border-color:var(--ink);color:#fff;}
-  .g-count{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .g-count{position:absolute;right:12px;bottom:10px;font-size:12px;color:#fff;background:rgba(0,0,0,.55);padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums;}
   .g-stage{position:relative;background:#0e0b18;}
   .g-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;}
   .g-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#222;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.3);}
   .g-nav.prev{left:12px;} .g-nav.next{right:12px;}
   .g-nav:hover{background:#fff;}
-  .gallery.gif-mode .g-nav,.gallery.gif-mode .g-foot{display:none;}
   .g-cap{margin:0;padding:12px 20px 4px;font-size:14px;color:var(--ink);}
   .g-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px 14px;}
   .g-thumbs{display:flex;gap:6px;overflow-x:auto;}
@@ -421,20 +416,14 @@
       </article>
 
       <!-- TODO: 플레이 링크가 있으면 추가하세요.
-           장면 이미지는 images/black-absolution/01.jpg ~ 09.jpg 로 올리면 갤러리로 표시되고, images/black-absolution.gif 가 있으면 GIF 탭이 추가됩니다. -->
+           장면 이미지는 images/black-absolution/01.jpg ~ 09.jpg 로 올리면 갤러리로 표시되고,  -->
       <article class="project" id="p-deck">
-        <div class="gallery" id="ba-gallery" data-base="images/black-absolution/" data-gif="images/black-absolution.gif" hidden>
-          <div class="g-bar">
-            <div class="g-tabs" role="tablist" aria-label="보기 방식">
-              <button type="button" class="g-tab on" data-mode="scenes" role="tab" aria-selected="true">장면별</button>
-              <button type="button" class="g-tab" data-mode="gif" role="tab" aria-selected="false" hidden>GIF</button>
-            </div>
-            <span class="g-count" aria-live="polite"></span>
-          </div>
+        <div class="gallery" id="ba-gallery" data-base="images/black-absolution/" hidden>
           <div class="g-stage">
             <button type="button" class="g-nav prev" aria-label="이전 장면">‹</button>
             <img class="g-img" alt="">
             <button type="button" class="g-nav next" aria-label="다음 장면">›</button>
+            <span class="g-count" aria-live="polite"></span>
           </div>
           <p class="g-cap"></p>
           <div class="g-foot">
@@ -629,10 +618,10 @@
       });
     })();
 
-    // 검은 면죄 장면 갤러리: 한 장면씩 넘겨 보기 + 자동 재생 + (있으면) GIF 보기
+    // 검은 면죄 장면 갤러리: 한 장면씩 넘겨 보기 + 자동 재생
     (function(){
       var root = document.getElementById('ba-gallery'); if(!root) return;
-      var base = root.getAttribute('data-base'), gifSrc = root.getAttribute('data-gif');
+      var base = root.getAttribute('data-base');
       var scenes = [
         ['01','타이틀 — 어둠 속 성기사와 검은 일식, 1막 \u201c오염된 성당\u201d의 분위기'],
         ['02','덱 선택 — 신성의 서 / 오염의 서 중 시작 책을 고른다'],
@@ -646,8 +635,7 @@
       ];
       var img = root.querySelector('.g-img'), cap = root.querySelector('.g-cap'), cnt = root.querySelector('.g-count');
       var thumbs = root.querySelector('.g-thumbs'), play = root.querySelector('.g-play');
-      var gifTab = root.querySelector('[data-mode="gif"]'), sceneTab = root.querySelector('[data-mode="scenes"]');
-      var cur = 0, timer = null, mode = 'scenes';
+      var cur = 0, timer = null;
       function src(i){ return base + scenes[i][0] + '.jpg'; }
       scenes.forEach(function(sc, i){
         var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', (i+1) + '번 장면');
@@ -669,24 +657,12 @@
       play.addEventListener('click', function(){ timer ? stop() : start(); });
       root.setAttribute('tabindex','0');
       root.addEventListener('keydown', function(e){
-        if(mode !== 'scenes') return;
         if(e.key === 'ArrowLeft'){ stop(); show(cur - 1); } else if(e.key === 'ArrowRight'){ stop(); show(cur + 1); }
       });
-      function setMode(m){
-        mode = m; stop();
-        root.classList.toggle('gif-mode', m === 'gif');
-        sceneTab.classList.toggle('on', m === 'scenes'); sceneTab.setAttribute('aria-selected', m === 'scenes');
-        gifTab.classList.toggle('on', m === 'gif'); gifTab.setAttribute('aria-selected', m === 'gif');
-        if(m === 'gif'){ img.src = gifSrc; img.alt = '검은 면죄 플레이 GIF'; cap.textContent = '플레이 GIF — 타이틀부터 첫 전투, 보상까지'; cnt.textContent = 'GIF'; }
-        else { show(cur); }
-      }
-      sceneTab.addEventListener('click', function(){ setMode('scenes'); });
-      gifTab.addEventListener('click', function(){ setMode('gif'); });
       // 첫 장면 이미지가 있을 때만 갤러리를 보여준다
       var probe = new Image();
       probe.onload = function(){ root.hidden = false; show(0); };
       probe.src = src(0);
-      var g = new Image(); g.onload = function(){ gifTab.hidden = false; }; g.src = gifSrc;
     })();
   </script>
 
