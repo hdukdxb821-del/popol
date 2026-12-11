@@ -12,6 +12,7 @@
   a{color:var(--navy)}
   .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
   .view:not(#v-home){max-width:900px;margin:0 auto}
+  #v-play{max-width:1160px!important}
   header.top{background:var(--paper);border-bottom:1px solid var(--line)}
   header.top .wrap{padding-top:48px;padding-bottom:36px}
   header.top h1{font-size:34px;line-height:1.3}
@@ -75,6 +76,8 @@
   .doc ul.toc li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
   .doc ul.toc li .tn{display:inline-block;width:28px;white-space:nowrap;color:var(--navy);font-weight:700}
   .doc ul.toc li.story{color:var(--muted);font-size:14px}
+  table.playt{table-layout:fixed;min-width:900px}
+  #v-play td:last-child{font-size:14px;line-height:1.6;width:52%;white-space:normal}
   footer{color:var(--muted);font-size:13px;padding:0 0 40px;text-align:center}
   @media(max-width:600px){.doc{padding:22px 18px}.list a{flex-wrap:wrap}.list .d{margin-left:38px;text-align:left;width:100%}header.top h1{font-size:22px}}
 </style>
@@ -269,19 +272,20 @@
     <div class="doc">
       <h2>게임 플레이 이력</h2>
       <p class="sub">직접 플레이한 게임</p>
-      <div class="tablewrap"><table>
-        <tr><th>게임</th><th>장르</th><th>개발사</th><th>기간</th><th>수준·기록</th></tr>
-        <tr><td>리그 오브 레전드</td><td>MOBA (5대5 팀 전략)</td><td>라이엇 게임즈</td><td>2014 ~ 현재</td><td>마스터</td></tr>
-        <tr><td>오버워치</td><td>팀 기반 FPS</td><td>블리자드</td><td>2016 ~ 현재</td><td>마스터</td></tr>
-        <tr><td>이터널 리턴</td><td>배틀로얄 + MOBA</td><td>님블뉴런</td><td>2025.08 ~ 현재</td><td>미스릴</td></tr>
-        <tr><td>테일즈런너</td><td>레이싱 액션</td><td>라운드원스튜디오</td><td>2025.07 ~ 2025.11</td><td>티어 없음</td></tr>
-        <tr><td>전략적 팀 전투 (롤토체스)</td><td>오토 배틀러</td><td>라이엇 게임즈</td><td>약 4년</td><td>마스터</td></tr>
-        <tr><td>로스트아크</td><td>MMORPG</td><td>스마일게이트 RPG</td><td>약 4개월</td><td>엔드 콘텐츠 클리어</td></tr>
-        <tr><td>메이플스토리</td><td>MMORPG</td><td>넥슨</td><td>약 8년</td><td>중상위권</td></tr>
-        <tr><td>할로우 나이트</td><td>메트로배니아</td><td>Team Cherry</td><td>2021 (2개월)</td><td>진엔딩</td></tr>
-        <tr><td>할로우 나이트: 실크송</td><td>메트로배니아</td><td>Team Cherry</td><td>2025.12 ~ 2026.01</td><td>진엔딩</td></tr>
-        <tr><td>스타듀 밸리</td><td>농장 시뮬레이션</td><td>ConcernedApe</td><td>2025.08 ~ 2025.10</td><td>엔딩</td></tr>
-        <tr><td>슬레이 더 스파이어 2</td><td>로그라이크 덱빌딩</td><td>Mega Crit</td><td>2026.03 ~ 2026.05</td><td>승천 10 클리어</td></tr>
+      <div class="tablewrap"><table class="playt">
+        <colgroup><col style="width:15%"><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:10%"><col style="width:42%"></colgroup>
+        <tr><th>게임</th><th>장르</th><th>개발사</th><th>기간</th><th>수준·기록</th><th>게임 특징</th></tr>
+        <tr><td>리그 오브 레전드</td><td>MOBA (5대5 팀 전략)</td><td>라이엇 게임즈</td><td>2014 ~ 현재</td><td>마스터</td><td>5명씩 두 팀이 라인을 나눠 성장한 뒤 상대 넥서스를 부수는 게임. 170종이 넘는 챔피언과 아이템 조합, 시즌마다 바뀌는 메타가 핵심이고, 팀원 간 역할 분담과 오브젝트 운영이 승패를 가른다.</td></tr>
+        <tr><td>오버워치</td><td>팀 기반 FPS</td><td>블리자드</td><td>2016 ~ 현재</td><td>마스터</td><td>5대5로 탱커·딜러·힐러 역할을 나눠 거점 점령이나 화물 운송 목표를 다투는 팀 FPS. 영웅마다 스킬이 뚜렷하게 달라 조준 실력만큼 영웅 조합과 궁극기 타이밍이 중요하다.</td></tr>
+        <tr><td>이터널 리턴</td><td>배틀로얄 + MOBA</td><td>님블뉴런</td><td>2025.08 ~ 현재</td><td>미스릴</td><td>루미아 섬에서 아이템을 모아 장비를 직접 조합하며 최후의 팀이 되는 배틀로얄. 지역이 시간에 따라 금지구역으로 바뀌어 동선 계획이 중요하고, MOBA식 스킬 전투가 결합돼 있다.</td></tr>
+        <tr><td>테일즈런너</td><td>레이싱 액션</td><td>라운드원스튜디오</td><td>2025.07 ~ 2025.11</td><td>티어 없음</td><td>동화 세계관의 맵을 달리며 순위를 겨루는 레이싱 액션. 장애물과 함정을 피하는 컨트롤이 핵심이고, 팀전과 미니게임 등 가볍게 즐기는 캐주얼 모드가 다양하다.</td></tr>
+        <tr><td>전략적 팀 전투 (롤토체스)</td><td>오토 배틀러</td><td>라이엇 게임즈</td><td>약 4년</td><td>마스터</td><td>8명이 상점에서 유닛을 사서 배치하면 전투가 자동으로 진행되는 오토 배틀러. 시너지 조합, 골드 이자 관리, 레벨업 타이밍 같은 운영 판단이 핵심이고 세트마다 유닛과 시너지가 바뀐다.</td></tr>
+        <tr><td>로스트아크</td><td>MMORPG</td><td>스마일게이트 RPG</td><td>약 4개월</td><td>엔드 콘텐츠 클리어</td><td>쿼터뷰 핵앤슬래시 전투의 MMORPG. 패턴을 익혀야 하는 레이드(군단장·카제로스 레이드)가 엔드 콘텐츠이고, 파티원 간 역할과 기믹 처리가 중요하다. 원정대 단위로 여러 캐릭터를 함께 키우는 구조다.</td></tr>
+        <tr><td>메이플스토리</td><td>MMORPG</td><td>넥슨</td><td>약 8년</td><td>중상위권</td><td>2003년부터 서비스 중인 2D 횡스크롤 MMORPG. 다양한 직업과 사냥·보스 콘텐츠, 스타포스·잠재능력 같은 장비 강화가 성장의 중심이며, 시즌 이벤트와 대규모 업데이트로 장기 운영되고 있다.</td></tr>
+        <tr><td>할로우 나이트</td><td>메트로배니아</td><td>Team Cherry</td><td>2021 (2개월)</td><td>진엔딩</td><td>벌레 왕국 할로우네스트를 탐험하는 2D 메트로배니아. 넓게 연결된 지도, 새 능력을 얻을 때마다 열리는 길, 패턴을 익혀야 하는 보스전이 특징이고, 이야기를 직접 말하지 않고 환경과 대사로 풀어낸다.</td></tr>
+        <tr><td>할로우 나이트: 실크송</td><td>메트로배니아</td><td>Team Cherry</td><td>2025.12 ~ 2026.01</td><td>진엔딩</td><td>할로우 나이트의 후속작으로 호넷이 주인공인 메트로배니아. 전작보다 빠른 이동과 공격, 실을 이용한 회복과 도구 시스템이 추가됐고, 퀘스트와 보스 구성이 늘어났다.</td></tr>
+        <tr><td>스타듀 밸리</td><td>농장 시뮬레이션</td><td>ConcernedApe</td><td>2025.08 ~ 2025.10</td><td>엔딩</td><td>할아버지의 농장을 물려받아 농사, 채집, 낚시, 광산 탐험을 하며 마을 주민과 관계를 쌓는 생활 시뮬레이션. 계절마다 바뀌는 작물과 축제, 정해진 목표 없이 내 속도로 하루를 계획하는 자유도가 핵심이다.</td></tr>
+        <tr><td>슬레이 더 스파이어 2</td><td>로그라이크 덱빌딩</td><td>Mega Crit</td><td>2026.03 ~ 2026.05</td><td>승천 10 클리어</td><td>카드로 전투하며 갈림길 지도를 따라 탑을 오르는 로그라이크 덱빌딩의 후속작. 런마다 카드와 유물 조합이 달라지고, 덱을 얼마나 압축하고 시너지를 만들지가 핵심이다. 승천 단계로 난이도를 올려 반복 도전한다.</td></tr>
       </table></div>
     </div>
   </section>
