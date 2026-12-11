@@ -79,6 +79,21 @@
   table.playt{table-layout:fixed;min-width:900px}
   #v-play td:last-child{font-size:14px;line-height:1.6;width:52%;white-space:normal}
   .summary-block{margin-top:34px;padding-top:6px;border-top:2px solid var(--navy)}
+  .t30h{margin-top:18px}
+  .t30{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+  .t30i{border:1px solid var(--line);border-radius:6px;background:#fafbfc}
+  .t30i summary{cursor:pointer;padding:10px 14px;display:flex;flex-direction:column;gap:2px;list-style:none}
+  .t30i summary::-webkit-details-marker{display:none}
+  .t30i summary::after{content:"+";position:absolute;right:14px}
+  .t30i{position:relative}
+  .t30i summary:after{top:10px;color:var(--navy);font-weight:700}
+  .t30i[open] summary:after{content:"−"}
+  .t30n{font-weight:600;font-size:15px;padding-right:20px}
+  .t30m{font-size:13px;color:var(--muted)}
+  .t30i p{padding:0 14px 12px;font-size:14.5px;line-height:1.7}
+  .t30i[open]{background:#fff}
+  .t30{align-items:start}
+  @media(max-width:700px){.t30{grid-template-columns:1fr}}
   footer{color:var(--muted);font-size:13px;padding:0 0 40px;text-align:center}
   @media(max-width:600px){.doc{padding:22px 18px}.list a{flex-wrap:wrap}.list .d{margin-left:38px;text-align:left;width:100%}header.top h1{font-size:22px}}
 </style>
@@ -98,7 +113,7 @@
     <ul class="cards">
       <li><a class="card" href="#study"><div class="thumb"><img src="thumbs/study.jpg" alt="공부 기록 미리보기"></div><div class="info"><span class="no">1</span><span class="name">공부 기록</span><span class="desc">『모바일 게임기획의 모든 것』 목차별 정리</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#event"><div class="thumb"><img src="thumbs/event.jpg" alt="이벤트 기획 미리보기"></div><div class="info"><span class="no">2</span><span class="name">이벤트 기획</span><span class="desc">메이플스토리 근본이즘 시즌 이벤트 기획서</span><span class="go">자세히 보기 →</span></div></a></li>
-      <li><a class="card" href="#play"><div class="thumb"><img src="thumbs/play.jpg" alt="게임 플레이 이력 미리보기"></div><div class="info"><span class="no">3</span><span class="name">게임 플레이 이력</span><span class="desc">롤·오버워치 마스터 등 직접 플레이한 게임</span><span class="go">자세히 보기 →</span></div></a></li>
+      <li><a class="card" href="#play"><div class="thumb"><img src="thumbs/play.jpg" alt="게임 플레이 이력 미리보기"></div><div class="info"><span class="no">3</span><span class="name">게임 플레이 이력</span><span class="desc">롤·오버워치 마스터, 모바일 매출 TOP 30 플레이 기록</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#data"><div class="thumb"><img src="thumbs/data.jpg" alt="데이터 분석 미리보기"></div><div class="info"><span class="no">4</span><span class="name">데이터 분석</span><span class="desc">모바일인덱스 매출 순위로 보는 플레이 우선순위</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#analysis"><div class="thumb"><img src="thumbs/analysis.jpg" alt="게임 분석 미리보기"></div><div class="info"><span class="no">5</span><span class="name">게임 분석</span><span class="desc">트릭컬·도깨비의 세계·니케·소드 X 스태프</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#plan"><div class="thumb"><img src="thumbs/plan.jpg" alt="게임 기획서 미리보기"></div><div class="info"><span class="no">6</span><span class="name">게임 기획서</span><span class="desc">윈터 홈 캘린더 (메이플스토리 시즌 상품)</span><span class="go">자세히 보기 →</span></div></a></li>
@@ -288,6 +303,48 @@
         <tr><td>스타듀 밸리</td><td>농장 시뮬레이션</td><td>ConcernedApe</td><td>2025.08 ~ 2025.10</td><td>엔딩</td><td>할아버지의 농장을 물려받아 농사, 채집, 낚시, 광산 탐험을 하며 마을 주민과 관계를 쌓는 생활 시뮬레이션. 계절마다 바뀌는 작물과 축제, 정해진 목표 없이 내 속도로 하루를 계획하는 자유도가 핵심이다.</td></tr>
         <tr><td>슬레이 더 스파이어 2</td><td>로그라이크 덱빌딩</td><td>Mega Crit</td><td>2026.03 ~ 2026.05</td><td>승천 10 클리어</td><td>카드로 전투하며 갈림길 지도를 따라 탑을 오르는 로그라이크 덱빌딩의 후속작. 런마다 카드와 유물 조합이 달라지고, 덱을 얼마나 압축하고 시너지를 만들지가 핵심이다. 승천 단계로 난이도를 올려 반복 도전한다.</td></tr>
       </table></div>
+
+      <h3 style="margin-top:34px">모바일 매출 TOP 30 플레이 기록</h3>
+      <p class="note">모바일인덱스 구글 플레이 매출 순위(2026년 10월 1일 기준) 1~30위 게임을 하나씩 1~2시간 플레이한 기록이다. 레벨과 진행도는 플레이를 마친 시점 기준이며, 게임명을 누르면 후기가 열린다.</p>
+        <h4 class="t30h">1~10위</h4>
+        <div class="t30">
+          <details class="t30i"><summary><span class="t30n">1. 제우스: 오만의 신 (Com2uS)</span><span class="t30m">플레이 1시간 40분 · 워리어 · 캐릭터 Lv.24</span></summary><p>그리스 신화 세계관의 MMORPG라 시작 연출부터 스킬 이펙트가 꽤 화려했다. 근거리인 워리어를 골랐는데, 돌진기가 있어서 원거리 유저들 사이에서도 몹을 뺏기는 느낌이 크지 않았다. 게임을 꺼도 일정 시간 사냥이 이어지는 AI 모드가 있어서 &quot;계속 켜놔야 하나&quot; 하는 부담은 적었다. 다만 퀘스트 흐름이나 UI는 기존 국산 MMO와 거의 같아서, 새로운 게임을 한다는 느낌은 약했다. 23레벨쯤 나오는 첫 보스는 자동 전투로는 안 깨져서, 수동으로 몇 번 도전하다가 거기서 마무리했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">2. 이클립스: 더 어웨이크닝 (Smilegate)</span><span class="t30m">플레이 1시간 30분 · 캐릭터 Lv.31</span></summary><p>튜토리얼에서 주인공이 거의 죽기 직전까지 몰리는 전투로 시작해서 첫인상은 좋았다. 오프라인 동안 재화가 쌓이는 &#x27;성소&#x27;와 자동 플레이를 돌리는 AI 모드가 핵심인데, 회사가 내세우는 &#x27;MMOLite&#x27;라는 말이 무슨 뜻인지 바로 와닿았다. 원할 때 켜고 끄는 &#x27;이클립스 타임&#x27;으로 사냥 효율을 올리는 구조도 편했다. 반면 타격감이 가볍고 커스터마이징 선택지가 적어서, 캐릭터에 애정이 생기기는 어려웠다.</p></details>
+          <details class="t30i"><summary><span class="t30n">3. 로블록스 (Roblox Corporation)</span><span class="t30m">플레이 1시간 50분 · 인기 체험 3개 플레이</span></summary><p>게임이라기보다 플랫폼이라서, 홈 화면 인기 탭에 뜬 체험을 하나씩 들어가 봤다. 농사·방치형 체험은 10분 만에 루프가 이해됐고, 생존형 체험은 친구랑 같이 했으면 훨씬 재밌었을 것 같았다. 체험마다 UI와 조작이 제각각이라 들어갈 때마다 다시 익혀야 하는 게 은근히 피곤했다. 매출 대부분이 로벅스로 아바타 꾸미기나 체험 내 게임패스를 사는 구조라는 게 눈에 보였다.</p></details>
+          <details class="t30i"><summary><span class="t30n">4. WOS: 화이트아웃 서바이벌 (Century Games)</span><span class="t30m">플레이 1시간 20분 · 용광로 Lv.8</span></summary><p>생존자 몇 명이 눈밭에서 정착지를 찾는 스토리로 시작하고, 용광로를 켜서 온도를 올리며 마을을 넓혀가는 구조다. 생존자에게 사냥꾼·요리사 같은 역할을 맡기는 부분이 초반엔 경영 게임처럼 느껴져서 의외로 재밌었다. 그런데 1시간쯤 지나니 건설 대기시간과 가속 아이템, 연맹 가입 권유가 계속 떠서 결국 전형적인 4X 전략 게임이라는 게 드러났다. 패키지 팝업이 너무 자주 떠서 흐름이 끊긴 게 제일 아쉬웠다.</p></details>
+          <details class="t30i"><summary><span class="t30n">5. 리니지M (NC Corporation)</span><span class="t30m">플레이 1시간 30분 · 기사 · 캐릭터 Lv.38</span></summary><p>신규 서버에 기사로 시작했다. 성장 지원 이벤트 덕분에 레벨은 생각보다 빨리 올랐다. 자동사냥이 기본이라 손으로 할 일은 거의 없었고, 혈맹 가입 채팅과 상점 알림이 계속 올라오는 분위기가 리니지다웠다. UI가 오래된 느낌이고 정보가 화면에 너무 빽빽해서 처음 하는 사람은 뭐부터 봐야 할지 헷갈린다. 오래 서비스한 게임답게 과금 상품 종류가 압도적으로 많다는 게 가장 인상적이었다.</p></details>
+          <details class="t30i"><summary><span class="t30n">6. 트릭컬 리바이브 (EPIDGames)</span><span class="t30m">플레이 1시간 50분 · 교주 Lv.21</span></summary><p>3주년 이벤트 기간에 시작해서 출석 보상과 뽑기 재화를 넉넉하게 받았다. 최애 사도 선택 모집에서 엘다인 1명과 3성 3명을 미리 고르는 방식이라, 첫 뽑기부터 원하는 캐릭터를 노릴 수 있어서 좋았다. 캐릭터 볼을 잡아당기는 교감 기능과 풀보이스 스토리가 이 게임의 매력 그 자체였고, 전투는 자동이라 부담이 없었다. 다만 스토리 대사가 길어서 스킵하지 않으면 성장 진도가 잘 안 나간다.</p></details>
+          <details class="t30i"><summary><span class="t30n">7. 킹샷: Kingshot (Century Games)</span><span class="t30m">플레이 1시간 10분 · 도시 센터 Lv.7</span></summary><p>광고에서는 디펜스 게임처럼 보였는데, 막상 해보니 초반 몇 판의 디펜스 스테이지를 빼면 화이트아웃 서바이벌과 거의 같은 구조의 중세판 도시 건설 게임이었다. 같은 회사 게임이라 UI 배치와 진행 흐름이 익숙해서 빠르게 적응했다. 무과금 추천 영웅을 찾아보니 초반엔 소수 영웅에 집중하라는 공략이 많아서 그대로 따라갔다. 광고와 실제 게임이 다르다는 점은 신규 유저 입장에서 꽤 실망스러울 것 같다.</p></details>
+          <details class="t30i"><summary><span class="t30n">8. 메이플 키우기 (NEXON)</span><span class="t30m">플레이 2시간 · 위자드(불·독) · 캐릭터 Lv.33</span></summary><p>토벤 머리에 흰 티, 몽둥이를 든 초보자 모습으로 메이플 아일랜드에서 시작해서 추억 보정이 확 들어왔다. 광역 사냥이 편하다는 얘기가 많아서 불독을 골랐는데, 자동사냥 속도가 확실히 빨랐다. 스킬 강화나 장비 교체가 터치 몇 번으로 끝나서 방치형인데도 직접 키우는 손맛이 있었다. 접속자가 많은데도 렉이나 튕김이 없어서, 오픈 초기 서버 안정성이 좋았다는 평이 이해됐다. 30레벨에 2차 전직까지 하고 2시간을 채웠다.</p></details>
+          <details class="t30i"><summary><span class="t30n">9. SOL: enchant (Netmarble)</span><span class="t30m">플레이 1시간 40분 · 캐릭터 Lv.21</span></summary><p>메인 퀘스트만 따라가도 20레벨 근처까지는 막힘없이 올라갔는데, 20레벨을 넘자 몬스터에게 명중이 잘 안 들어가서 확 느려졌다. 커뮤니티 공략대로 고급 장비를 +4까지 강화하고(여기까지는 실패가 없다) 나인 상점에서 갓아머를 사니 다시 사냥이 됐다. 한 계정으로 캐릭터 3개를 동시에 키우는 스쿼드 모드는 신선했다. 다만 초반 정체 구간을 넘으려면 공략을 찾아봐야 해서 처음 하는 사람에겐 불친절했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">10. 운빨존많겜 (111%)</span><span class="t30m">플레이 1시간 · 유저 Lv.9</span></summary><p>2인 협동으로 영웅을 랜덤 소환하고 합성해서 웨이브를 막는 디펜스다. 한 판이 짧아서 1시간 동안 여러 판을 돌렸다. 신화 영웅 조합식을 몰라서 처음엔 계속 졌는데, 갤러리 뉴비 공략을 보고 거인 소환 타이밍을 맞추니 보통 난이도는 깰 수 있었다. 랜덤 매칭된 상대가 초보면 같이 터지는 구조라 운 요소가 진짜 크다. 초반 핵심 딜러인 헤일리가 유저 레벨 12에 열려서, 1시간 플레이로는 거기까지 못 갔다.</p></details>
+        </div>
+        <h4 class="t30h">11~20위</h4>
+        <div class="t30">
+          <details class="t30i"><summary><span class="t30n">11. 가십하버: 합성 &amp; 스토리 게임 (Microfun)</span><span class="t30m">플레이 1시간 · 플레이어 Lv.8</span></summary><p>같은 아이템 두 개를 합쳐 상위 아이템을 만들고, 손님 주문을 채우며 낡은 항구를 복원하는 머지 게임이다. 캐릭터들 사이의 가십 스토리가 조금씩 풀려서 다음 대화가 궁금해지는 구조가 은근히 잘 짜여 있었다. 다만 에너지가 금방 바닥나서 40분쯤부터는 기다리거나 결제하라는 화면을 자주 봤다. 보드가 아이템으로 꽉 차서 정리하는 데 시간을 꽤 썼다.</p></details>
+          <details class="t30i"><summary><span class="t30n">12. 로얄 매치 (Dream Games)</span><span class="t30m">플레이 1시간 20분 · 레벨 52</span></summary><p>전형적인 3매치 퍼즐인데 레벨 하나가 1~2분이라 템포가 빨랐다. 왕이 등장하는 연출과 성 꾸미기 보상이 깔끔하고, 광고가 거의 없어서 쾌적했다. 40레벨 근처부터 이동 횟수가 빠듯한 판이 나오기 시작했다. 하트가 다 떨어졌을 때 코인으로 이동 횟수 5번을 사라는 유도가 꽤 집요했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">13. 오딘: 발할라 라이징 (Kakao Games)</span><span class="t30m">플레이 1시간 40분 · 버서커 · 캐릭터 Lv.33</span></summary><p>출시된 지 몇 년 된 게임인데도 북유럽풍 필드 그래픽은 아직 상위권이었다. 신규·복귀 성장 지원 덕분에 메인 퀘스트 자동 진행만으로 레벨은 금방 올랐다. 다만 오래된 서버라 주변에 저레벨 유저가 거의 없어서, 혼자 튜토리얼을 도는 느낌이 강했다. 화면 곳곳에 패키지와 이벤트 아이콘이 많아서 처음엔 무엇부터 눌러야 할지 헷갈렸다.</p></details>
+          <details class="t30i"><summary><span class="t30n">14. 라스트 워: 서바이벌 (FUNFLY)</span><span class="t30m">플레이 1시간 · 본부 Lv.10</span></summary><p>광고에서 보던 길 위의 숫자 게이트를 통과하는 슈팅은 초반 미니게임으로만 잠깐 나왔다. 본편은 좀비 아포칼립스 배경의 기지 건설·연맹 전략 게임이었다. 건설 대기시간이 짧은 초반 30분은 시원시원했지만, 그 뒤로는 화이트아웃 서바이벌과 비슷한 흐름이었다. 연맹 가입 권유와 첫 결제 패키지 팝업이 반복적으로 떠서 몰입이 깨졌다.</p></details>
+          <details class="t30i"><summary><span class="t30n">15. 승리의 여신: 니케 (Level Infinite)</span><span class="t30m">플레이 1시간 50분 · 지휘관 Lv.24 · 캠페인 챕터 3</span></summary><p>엄폐물 뒤에서 조준해 쏘는 백뷰 슈팅 전투가 다른 수집형 RPG와 확실히 달랐다. 스토리가 생각보다 진지하고 연출도 좋아서 스킵하지 않고 끝까지 봤다. 초반 무료 뽑기로 SSR이 하나 나와서 챕터 3까지는 막힘이 없었다. 다만 기기가 금방 뜨거워졌고, 업데이트 다운로드 용량이 커서 처음 들어가기까지 오래 걸렸다.</p></details>
+          <details class="t30i"><summary><span class="t30n">16. FC 모바일 (NEXON)</span><span class="t30m">플레이 1시간 10분 · 구단 Lv.14</span></summary><p>튜토리얼 경기를 하고 시즌 이벤트 선수팩을 열면서 스쿼드를 짰다. 경기는 직접 조작해도 되고 자동이나 하이라이트만 보는 모드도 있어서 짧게 하기 좋았다. 실제 선수 라이선스와 중계 연출이 강점이다. 반면 이벤트·미션 탭이 너무 많아서 보상 받는 데만 10분 넘게 걸렸다. 결국 강화와 팀 OVR 경쟁이 핵심이라 과금 압박이 체감됐다.</p></details>
+          <details class="t30i"><summary><span class="t30n">17. 열혈강호: 넥스트 (Kingnet)</span><span class="t30m">플레이 1시간 30분 · 도무사 · 캐릭터 Lv.28</span></summary><p>원작 만화 IP의 무협 MMORPG로, 35레벨에 정파와 사파 중 하나를 골라 세력전에서 맞붙는 구조인데, 1시간 반으로는 거기까지 못 갔다. 스킬을 이어 쓰는 콤보 시스템이 있지만 모바일 터치로는 손이 바빠서 대부분 자동으로 돌렸다. 10레벨 1차 전직까지는 금방 올랐는데, 레벨업할 때마다 새 기능 해금 팝업과 이벤트 아이콘이 한꺼번에 쏟아졌다. 전형적인 중국산 MMO 느낌이 강했고, 원작 캐릭터가 나오는 장면 말고는 차별점이 약했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">18. 쿠키런 키우기 - 쿠키런: 크럼블 (Devsisters)</span><span class="t30m">플레이 1시간 30분 · 메인 스테이지 1-12 · 크럼블 Lv.4</span></summary><p>튜토리얼부터 웹툰 컷신으로 쿠키들의 만담이 나와서 쿠키런 특유의 분위기가 잘 살아 있었다. 쿠키를 최대 12마리까지 한 번에 내보내는 떼 전투라 화면이 정신없지만 보는 맛이 있다. 장비는 오븐이 자동으로 뽑아줘서 파밍 부담이 적었다. 다만 방치형 기본 틀을 그대로 따라서, 1시간쯤 지나니 성장 루프가 다른 키우기 게임과 거의 같다고 느꼈다.</p></details>
+          <details class="t30i"><summary><span class="t30n">19. 후더덕 서바이벌 (Joy Nice Games)</span><span class="t30m">플레이 1시간 20분 · 스테이지 11</span></summary><p>좀비 세계에서 오리들이 기지를 지키는 디펜스 겸 슈팅 게임으로, 낮에는 자원을 모아 기지를 올리고 밤에는 몰려오는 좀비 웨이브를 막는다. 웨이브 중간마다 스킬 3개 중 하나를 고르는 로그라이크 요소가 있어서 판마다 빌드가 달라졌다. 777뽑기는 이벤트 메뉴에서 단계별로 받는 방식이라, 한 번에 다 주는 줄 알았던 나는 조금 김이 샜다. 세로 화면이라 한 손으로 하기 편했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">20. 라스트 어사일럼: 페스트 (37GAMES)</span><span class="t30m">플레이 1시간 10분 · 성소 Lv.9</span></summary><p>역병 의사가 되어 환자를 병동에 받고, 약초로 치료제를 만들며 성소를 키우는 경영형 전략 게임이다. 환자를 직접 옮겨 치료하는 초반 파트는 신선했고, 쥐 떼를 막는 타워 디펜스 맵도 따로 있었다. 하지만 영웅 원정과 월드맵이 열리면서 결국 다른 4X 게임과 같은 구조로 돌아갔다. 다크 판타지 분위기 자체는 마음에 들었다.</p></details>
+        </div>
+        <h4 class="t30h">21~30위</h4>
+        <div class="t30">
+          <details class="t30i"><summary><span class="t30n">21. 테이스티 트레블: 합성 게임 (Century Games)</span><span class="t30m">플레이 1시간 · 플레이어 Lv.9</span></summary><p>주방 재료를 합쳐 요리를 만들고, 관광객 주문을 채워 코인을 모은 뒤 새 여행지를 여는 머지 게임이다. 재료가 요리로 바뀌는 단계가 눈에 잘 보여서 다음 합성이 기대됐다. 다만 가십하버와 진행 방식이 거의 같아서, 테마만 바뀐 느낌도 들었다. 에너지가 떨어지면 광고 시청이나 결제 말고는 할 게 없어서 한 번에 오래 하기는 어려웠다.</p></details>
+          <details class="t30i"><summary><span class="t30n">22. 명조: 워더링 웨이브 (KURO GAMES)</span><span class="t30m">플레이 2시간 · 연각 Lv.11</span></summary><p>오픈월드 액션 RPG라 처음 받는 데이터 용량부터 컸다. 전투는 회피 타이밍에 맞춰 반격하는 손맛이 확실했고, 적을 잡아 &#x27;에코&#x27;로 흡수해 쓰는 시스템이 재밌었다. 맵 이동도 벽 타기와 활공이 있어서 시원했다. 아쉬운 건 초반 스토리 용어가 너무 많아서 흐름을 따라가기 어려웠다는 점이다. 폰으로 오래 하면 발열이 꽤 심했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">23. 씨사이드 익스케이프: 합성 &amp; 스토리 게임 (Microfun)</span><span class="t30m">플레이 1시간 · 플레이어 Lv.7</span></summary><p>가십하버와 같은 회사 게임이라 합성, 주문, 스토리가 이어지는 구조가 거의 똑같았다. 해변 휴양지를 복원하는 테마와 캐릭터 대사 톤이 조금 더 가볍고 밝았다. 이미 가십하버를 해 봐서 적응은 빨랐는데, 그만큼 새로운 재미는 적었다. 같은 회사가 비슷한 게임 두 개를 동시에 상위권에 올려놓은 게 신기했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">24. 꿈의 정원 (Playrix)</span><span class="t30m">플레이 1시간 10분 · 레벨 38</span></summary><p>3매치 퍼즐을 깨서 별을 모으고, 그 별로 정원을 하나씩 고쳐 나가는 게임이다. 집사 캐릭터가 이야기를 끌고 가서 퍼즐만 하는 것보다 동기부여가 됐다. 오래된 게임이라 그런지 UI와 연출이 안정적이고 버그도 못 봤다. 다만 30레벨 이후로 난도가 갑자기 오르는 판이 섞여 나와서, 부스터를 사라는 유도가 느껴졌다.</p></details>
+          <details class="t30i"><summary><span class="t30n">25. 컴투스프로야구V26 (Com2uS)</span><span class="t30m">플레이 1시간 30분 · 구단 Lv.12</span></summary><p>실제 KBO 선수와 구장이 그대로 나와서 야구 팬이면 반가울 게임이다. 타격은 직접 타이밍을 맞추는 방식이라 처음 몇 경기는 삼진만 당했는데, 익숙해지니 손맛이 있었다. 경기 하나가 길어서 대부분은 자동이나 하이라이트로 넘겼다. 선수 카드 뽑기와 강화가 핵심이라 결국 덱 맞추기 게임이라는 느낌이 들었다.</p></details>
+          <details class="t30i"><summary><span class="t30n">26. 로그W: 리메인즈 오브 갓 (Efun)</span><span class="t30m">플레이 1시간 40분 · 궁수 · 캐릭터 Lv.38</span></summary><p>세로 화면으로 유적을 탐험하고 상자를 열어 장비를 모으는 MMORPG다. 사전예약 보상과 웹툰 &#x27;신의 탑&#x27; 콜라보 보상이 많아서 초반 뽑기는 넉넉했다. 레벨은 정말 빨리 올랐지만, 탈것·날개·코스튬 같은 성장 요소가 다 전투력에 묶여 있었다. 그래서 화면마다 관련 상품이 붙어 있는 게 부담스러웠다. 방치에 가까운 자동 진행이라 직접 하는 재미는 약했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">27. 라스트 Z: 서바이벌 슈터 (Florere Game)</span><span class="t30m">플레이 1시간 · 셸터 Lv.9</span></summary><p>광고에서는 좀비를 피하면서 쏘는 슈팅 게임처럼 보였는데, 실제로는 셸터를 짓고 영웅을 키우는 좀비 4X 전략 게임이었다. 슈팅 파트는 초반 스테이지에 조금 나오는 정도였다. 라스트 워를 먼저 해 봐서 그런지 진행 흐름이 거의 같다고 느꼈다. 스토어 리뷰에도 광고와 다르다는 말이 꽤 있어서, 나만 그렇게 느낀 건 아닌 것 같다.</p></details>
+          <details class="t30i"><summary><span class="t30n">28. 로얄 킹덤 (Dream Games)</span><span class="t30m">플레이 1시간 · 레벨 45</span></summary><p>로얄 매치를 만든 회사의 후속작이라 퍼즐 감각은 거의 같았고, 왕국을 넓혀 가는 메타가 붙어 있었다. 악역 캐릭터와 대결하는 연출이 추가돼서 로얄 매치보다 스토리 느낌이 조금 더 났다. 로딩이 짧고 광고가 없는 점은 여전히 좋았다. 다만 로얄 매치를 바로 이어서 하니 차이를 크게 느끼진 못했다.</p></details>
+          <details class="t30i"><summary><span class="t30n">29. 탑 로드 (GAME SPARK)</span><span class="t30m">플레이 1시간 10분 · 스테이지 20</span></summary><p>좌우로 움직이며 숫자 게이트를 통과해 병사를 늘리고, 적 방어선에 돌격하는 러너식 전투가 메인이다. 광고와 실제 플레이가 거의 같아서 오히려 놀랐다. 스테이지 사이사이에 영지 건설과 영웅 모집이 섞여 있었다. 30분쯤 지나니 영지 쪽이 점점 4X 전략 게임처럼 커지는 게 보였다. 짧게 한 판씩 하기에는 가볍고 괜찮았다.</p></details>
+          <details class="t30i"><summary><span class="t30n">30. 협타디: 협동 타워 디펜스 (Supermagic)</span><span class="t30m">플레이 1시간 · 유저 Lv.8</span></summary><p>두 명이 각자 전장을 맡아 가운데 마왕성을 같이 지키는 랜덤 소환 디펜스다. 버튼을 눌러 유닛을 뽑고 같은 유닛끼리 합치는 방식이라 운빨존많겜이랑 감각이 비슷했다. 랜덤 매칭 상대가 일찍 나가버리면 혼자 버티기가 힘들었다. 솔로 모드가 따로 있어서 연습하기는 좋았고, 마물 캐릭터들이 귀여워서 모으는 재미가 있었다.</p></details>
+        </div>
     </div>
   </section>
 
