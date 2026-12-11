@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안현민 | 취업 준비 자료</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{--ink:#1b2230;--muted:#5f6b7a;--line:#d9dee6;--page:#f5f6f8;--paper:#fff;--navy:#1f3a68;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Pretendard',-apple-system,'Malgun Gothic',sans-serif;background:var(--page);color:var(--ink);line-height:1.7;font-size:16px;word-break:keep-all;overflow-wrap:break-word}
+  a{color:var(--navy)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+  header.top .wrap{padding-top:36px;padding-bottom:28px}
+  header.top h1{font-size:26px;line-height:1.35}
+  header.top p{color:var(--muted);margin-top:6px;font-size:15px}
+  main{padding:28px 0 64px}
+  .list{background:var(--paper);border:1px solid var(--line);border-radius:6px;list-style:none}
+  .list li+li{border-top:1px solid var(--line)}
+  .list a{display:flex;gap:16px;align-items:baseline;padding:16px 20px;text-decoration:none;color:inherit}
+  .list a:hover{background:#f0f3f8}
+  .list .n{color:var(--navy);font-weight:700;width:22px;flex:none}
+  .list .t{font-weight:600}
+  .list .d{color:var(--muted);font-size:14px;margin-left:auto;text-align:right}
+  .view{display:none}
+  .view.on{display:block}
+  .back{display:inline-block;margin-bottom:14px;font-size:14px;color:var(--navy);text-decoration:none}
+  .back:hover{text-decoration:underline}
+  .doc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:32px 34px}
+  .doc h2{font-size:22px;margin-bottom:4px}
+  .doc .sub{color:var(--muted);font-size:14px;margin-bottom:22px}
+  .doc h3{font-size:16px;margin:24px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+  .doc p,.doc li{font-size:15.5px}
+  .doc ul{padding-left:20px}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#eef1f6;font-weight:600}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+  .tabs button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);background:var(--paper);border-radius:4px;cursor:pointer;color:var(--ink)}
+  .tabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .pane{display:none}.pane.on{display:block}
+  .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:4px;font-size:14.5px;font-weight:600}
+  .btn.ghost{background:var(--paper);color:var(--navy);border:1px solid var(--navy)}
+  .gamebox{margin-top:14px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#0e0b18}
+  .gamebox iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+
+  .doc .lead{background:#eef1f6;border-left:3px solid var(--navy);padding:12px 16px;margin:10px 0 4px;font-size:15.5px}
+  .doc ol.src{padding-left:20px;font-size:14px;color:var(--muted)}
+  .doc ol.src li{margin:3px 0;word-break:break-all}
+  .doc .note{font-size:14px;color:var(--muted);margin:8px 0}
+  .doc h4{font-size:15.5px;margin:16px 0 2px}
+  .tl{border-left:2px solid var(--line);margin:8px 0 0 4px;padding-left:16px;list-style:none}
+  .tl li{margin:0 0 8px;font-size:15px}
+  .tl b{color:var(--navy)}
+  .tablewrap{overflow-x:auto}
+  footer{color:var(--muted);font-size:13px;padding:0 0 40px;text-align:center}
+  @media(max-width:600px){.doc{padding:22px 18px}.list a{flex-wrap:wrap}.list .d{margin-left:38px;text-align:left;width:100%}header.top h1{font-size:22px}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <h1>안현민 취업 준비 자료</h1>
+  <p>유한대학교 게임콘텐츠전공 · 게임 QA·기획 지망</p>
+</div></header>
+
+<main class="wrap">
+
+  <!-- 목록 -->
+  <section class="view on" id="v-home">
+    <ol class="list">
+      <li><a href="#event"><span class="n">2</span><span class="t">이벤트 기획</span><span class="d">메이플스토리 근본이즘 시즌 이벤트</span></a></li>
+      <li><a href="#data"><span class="n">4</span><span class="t">데이터 분석</span><span class="d">모바일인덱스 매출 순위 분석</span></a></li>
+      <li><a href="#analysis"><span class="n">5</span><span class="t">게임 분석</span><span class="d">트릭컬·도깨비·니케·소드 X 스태프</span></a></li>
+      <li><a href="#plan"><span class="n">6</span><span class="t">게임 기획서</span><span class="d">윈터 홈 캘린더 (메이플스토리)</span></a></li>
+      <li><a href="#game"><span class="n">7</span><span class="t">간단한 게임</span><span class="d">검은 면죄 (직접 플레이)</span></a></li>
+    </ol>
+  </section>
+
+  <!-- 1 -->
+<!-- 2 -->
+  <section class="view" id="v-event">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>이벤트 기획</h2>
+      <p class="sub">메이플스토리 「다시, 초심으로」 근본이즘 시즌 이벤트</p>
+
+      <table>
+        <tr><th>대상 게임</th><td>메이플스토리 (MapleStory)</td></tr>
+        <tr><th>연계 트렌드</th><td>근본이즘 (Returning to the Fundamentals), 「트렌드 코리아 2026」</td></tr>
+        <tr><th>운영 기간</th><td>2026.11.06(금) ~ 12.03(목), 4주간</td></tr>
+      </table>
+
+      <h3>1. 기획 배경 및 트렌드 분석</h3>
+      <h4>1-1. 트렌드 코리아 2026: 근본이즘</h4>
+      <p>「트렌드 코리아 2026」은 AI 대전환 시대 속에서 소비자들이 화려한 신제품·자극적 콘텐츠보다 '원래의 나, 원래의 가치'로 회귀하려는 흐름을 '근본이즘(Returning to the Fundamentals)'으로 명명했다. 유행이 작고 빠르게 생성·소멸하는 시대일수록, 오래되었지만 검증된 원류의 재발견이 오히려 강한 소비 동력이 된다는 것이 핵심 메시지다.</p>
+      <h4>1-2. 왜 메이플스토리인가</h4>
+      <ul>
+        <li>2003년 출시 이후 20년 이상 서비스되며 세대를 아우르는 '원조 감성' 자산을 보유한 몇 안 되는 국내 IP</li>
+        <li>복귀 유저 다수가 '어릴 때 하던 그 느낌'을 재경험하고 싶어 하는 명확한 니즈를 보유 (커뮤니티 반응 기반)</li>
+        <li>클래식 맵·BGM·초기 코스튬 등 재사용 가능한 원본 에셋이 이미 존재해 낮은 개발 리소스로 몰입감 있는 이벤트 구현 가능</li>
+      </ul>
+      <h4>1-3. 이벤트 개요</h4>
+      <table>
+        <tr><th>이벤트명</th><td>다시, 초심으로: 근본이즘 시즌 이벤트</td></tr>
+        <tr><th>목적</th><td>휴면·복귀 유저 유입 확대 및 장기 유저 락인, 코스메틱 매출 견인</td></tr>
+        <tr><th>KPI</th><td>① 휴면 6개월 이상 복귀 유저 +15% ② 이벤트 기간 DAU +10% ③ 코스메틱 캐시 매출 +8% (3개 항목 모두 직전 유사 시즌 이벤트 평균 대비)</td></tr>
+        <tr><th>기간 / 대상</th><td>2026.11.06(금)~12.03(목), 4주 | 전 서버 전 유저 (복귀·장기 휴면 유저 우대 보상 별도 설계)</td></tr>
+      </table>
+
+      <h3>2. 핵심 콘텐츠 상세</h3>
+      <h4>2-1. 클래식 원정대: 퀘스트 라인 '지난날의 지도'</h4>
+      <p>이벤트 시작과 동시에 전 캐릭터의 우편함으로 낡은 지도 아이템 '빛바랜 지도 조각'이 지급된다. 이를 사용하면 월드맵에 오직 이벤트 기간에만 노출되는 근본이즘 전용 경로가 생성되며, 유저는 엘리니아 → 헤네시스 → 페리온 → 커닝시티 → 리스항구 5개 마을을 순서 제약 없이 자유롭게 순회할 수 있다. 각 마을에 입장하는 순간 배경음악이 2003~2007년 서비스 초기 버전 BGM으로 자동 전환되고, 화면 하단 UI 프레임 역시 당시 사용되던 각진 골드 프레임으로 일시 변경되어 접속하자마자 '예전 그 느낌'을 시각·청각적으로 체감하게 한다.</p>
+      <p>마을마다 초기 버전 대사를 그대로 복원한 NPC 한 명이 배치되어 짧은 회상형 이벤트 대사를 출력한다. 예를 들어 헤네시스의 캐서린은 "오랜만이네, 초보자님. 아직도 이 마을을 기억해?"라는 대사와 함께 완료 스탬프를 지급하고, 페리온의 대장장이 트레이는 초창기 강화 실패 드립을 살린 유머러스한 대사로 향수와 웃음을 동시에 유도한다. 다섯 마을을 모두 순회하면 '원류의 발자취' 스탬프 5개가 모두 채워지며, 자동으로 완료 보상 우편이 발송된다.</p>
+      <div class="tablewrap"><table>
+        <tr><th>마을</th><th>등장 NPC / 컨셉</th><th>연출 포인트</th></tr>
+        <tr><td>엘리니아</td><td>정령 아카이브 안내인</td><td>초창기 오르골풍 BGM</td></tr>
+        <tr><td>헤네시스</td><td>캐서린</td><td>회상 대사 + 초기 UI</td></tr>
+        <tr><td>페리온</td><td>대장장이 트레이</td><td>강화 실패 드립 재현</td></tr>
+        <tr><td>커닝시티</td><td>초창기 노점 상인</td><td>올드 노점 UI 스킨</td></tr>
+        <tr><td>리스항구</td><td>항해사 헬레나</td><td>초기 승선 연출 복원</td></tr>
+      </table></div>
+      <p>레벨 제약은 두지 않되, Lv.200 이상 고레벨 유저에게는 마을 간 즉시 이동이 가능한 '추억의 순간이동' 티켓을 별도 지급하여 반복 이동으로 인한 피로도를 낮춘다. 또한 다섯 마을을 모두 순회한 후에만 발견되는 숨겨진 대사(구 버전 GM 이벤트를 오마주한 이스터에그)를 하나 배치해, 커뮤니티 내 자발적 공유·화제성을 유도한다. 단, BGM·UI 변경 연출은 이벤트에 참여 중인 캐릭터 개인 클라이언트에만 적용되는 개인 인스턴스 연출로, 같은 채널·같은 맵에 있는 비참여 유저나 다른 유저의 화면에는 영향을 주지 않는다.</p>
+
+      <h4>2-2. 근본템 복각함: 2003~2012 코스튬 복각 프로젝트</h4>
+      <p>역대 인기 코스튬 10종을 시대순으로 복각한 확률형 상자다. 상자는 캐시 상점에서 직접 구매하거나, 클래식 원정대·초심 스피드런에서 획득한 '원류의 발자취' 스탬프 30개로도 1회 교환할 수 있어 과금 유저와 무과금 유저 모두에게 참여 동기를 제공한다. 등급은 일반·레어·에픽·유니크 4단계로 나뉘며, 등급이 높을수록 초기 서비스 시절 실제로 화제였던 상징적 코스튬(예: 초창기 이벤트 한정 헤어·성인식 세트 계열 디자인 모티프)이 배치된다.</p>
+      <div class="tablewrap"><table>
+        <tr><th>등급</th><th>구성</th><th>등장 확률</th></tr>
+        <tr><td>일반</td><td>초기 헤어·성형 쿠폰</td><td>60%</td></tr>
+        <tr><td>레어</td><td>복각 상의/하의 세트</td><td>28%</td></tr>
+        <tr><td>에픽</td><td>복각 망토·훈장</td><td>10%</td></tr>
+        <tr><td>유니크</td><td>상징적 한정 풀세트 코스튬</td><td>2%</td></tr>
+      </table></div>
+      <p>무자각 과금을 방지하기 위해 30회 구매 시 유니크 등급 중 하나를 확정 지급하는 천장(피티) 시스템을 도입하고, 확률·천장 수치는 오픈 1주일 전 공식 카페·인게임 공지를 통해 100% 사전 고지한다. 상자 1회 구매가는 990메이플포인트(약 9,900원)로 책정하며, 천장 도달까지의 실질 소요 비용(약 29.7만 원 수준)도 확률표와 함께 그대로 병기해 '얼마의 확률로, 최대 얼마에 무엇을 살 수 있는지'를 감추지 않는다. 이는 '프라이스 디코딩' 트렌드가 강조하는 '소비자가 정확히 무엇을, 얼마의 확률로 사는지 아는 소비'와 맞닿아 있어, 단순 판매 이벤트가 아니라 트렌드 정합성을 갖춘 장치로 기능한다.</p>
+
+      <h4>2-3. 초심 스피드런: 리메이크 던전 '기억의 미궁'</h4>
+      <p>Lv.1~30 구간의 대표 사냥터(개미굴, 주니어 발록 던전 등)를 모티프로 재구성한 전용 리메이크 던전에서 진행되는 타임어택 콘텐츠다. 던전은 이벤트 시작(W1)과 동시에 상시 오픈되며, 3갈래 분기 경로로 설계되어 매 시도마다 경로가 무작위 배정되고, 최속 클리어 기록만이 개인 랭킹에 반영된다. 파티 플레이와 솔로 플레이 랭킹을 분리 집계해 저사양·저레벨 신규 유저도 부담 없이 도전할 수 있도록 하며, 클리어 타임은 서버 측에서 검증하여 비정상 기록(매크로·클라이언트 조작 의심 케이스)은 자동 필터링 후 운영자 육안 검수를 거친다.</p>
+      <p>랭킹은 주간 단위로 갱신되며, 4주간 누적된 개인 최고 기록을 기준으로 최종 순위를 확정한다. 상위 1%(서버별 상위 100명 내외)에게는 이벤트 전용 한정 스킨과 큐브를, 상위 10%(약 1,000명)에게는 이벤트 전용 이펙트링을 지급해 소수 상위권뿐 아니라 성실 참여 유저층까지 폭넓게 보상 체감을 느끼도록 설계했다.</p>
+
+      <h3>3. 보상 설계</h3>
+      <table>
+        <tr><th>참여형 (일일 출석)</th><td>스타포스 강화권, 익스트림 성장의 비약, '근본 여행자' 칭호 (28일 캘린더 방식)</td></tr>
+        <tr><th>랭킹형 (스피드런)</th><td>서버별 상위 100명: 한정 스킨 + 에디셔널 큐브 10개 / 상위 1,000명: 이벤트 전용 이펙트링</td></tr>
+        <tr><th>완주형 (4주 개근)</th><td>칭호 '근본의 계승자' + 시즌 한정 펫 '올디' + 잠재능력 재설정 이용권 3개</td></tr>
+      </table>
+      <p class="note">설계 원칙: 전량 코스메틱·타이틀·소비성 강화 재화로 구성하여 전투력 인플레이션 및 과금 유도 논란을 차단한다.</p>
+
+      <h3>4. 추진 일정</h3>
+      <table>
+        <tr><th>W1</th><td>이벤트 오픈: 클래식 원정대 퀘스트 라인 + 초심 스피드런 던전 동시 공개, 복각함 확률·천장 사전 공지</td></tr>
+        <tr><th>W2</th><td>근본템 복각함 오픈, 커뮤니티 인플루언서 협업 콘텐츠 배포</td></tr>
+        <tr><th>W3</th><td>스피드런 중간 랭킹 발표 및 참여 독려 푸시, 스트리머 협업 대전 이벤트 방영</td></tr>
+        <tr><th>W4</th><td>스피드런 최종 랭킹 마감, 전 콘텐츠 보상 일괄 정산·지급, 사후 설문 및 효과 분석</td></tr>
+      </table>
+
+      <h3>5. 리스크 및 검토사항</h3>
+      <ul>
+        <li>보상 전량 코스메틱/타이틀/소비성 재화 구성 → 밸런스·과금 유도 논란 최소화</li>
+        <li>초기 마을 접속 집중 예상 → 오픈 전 저사양 서버 부하 테스트 선행 (QA팀 협의 필요)</li>
+        <li>복각함 확률형 아이템 규제 이슈 → 확률 정보 사전 100% 공개로 선제 대응</li>
+        <li>올드 유저 향수 vs 신규 유저 이해도 격차 → 클래식 원정대 내 짧은 배경 설명 텍스트 삽입</li>
+        <li>클래식 원정대 연출(BGM·UI)이 비참여 유저에게도 노출될 수 있다는 오해 → 개인 인스턴스 연출임을 공지문·인게임 툴팁에 명시</li>
+        <li>콘텐츠 순차 오픈(W2 복각함, W3 랭킹 집중)으로 인한 일정 혼선 → 오픈 전 통합 로드맵 이미지를 공지사항 상단에 고정 노출</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3 -->
+<!-- 4 -->
+  <section class="view" id="v-data">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>데이터 분석</h2><p class="sub">모바일인덱스 매출 순위 자료로 보는 "어떤 게임을 플레이해야 하는가"</p>
+
+      <h3>결론</h3>
+      <p class="lead">가장 먼저 플레이할 게임은 <b>제우스: 오만의 신</b>이다. 6개 순위표 모두에서 TOP4 안에 있었고 평균 순위가 2.0으로 1위다. 양 스토어에서 모두 강해서 플랫폼 편차도 거의 없다(구글/앱스토어 평균 순위 차이 1).</p>
+
+      <h3>플레이 우선순위</h3>
+      <div class="tablewrap"><table>
+        <tr><th>순위</th><th>게임</th><th>평균 순위*</th><th>선정 근거</th></tr>
+        <tr><td>1</td><td>제우스: 오만의 신</td><td>2.0</td><td>6개 순위표 모두 TOP4. 가장 안정적인 1위권</td></tr>
+        <tr><td>2</td><td>리니지M</td><td>2.7</td><td>6개 모두 TOP5. 양 스토어 모두 안정적</td></tr>
+        <tr><td>3</td><td>WOS: 화이트아웃 서바이벌</td><td>5.5</td><td>구글 4위 고정, 앱스토어 6→7→8위. 같은 회사(Century Games)의 킹샷(평균 9.2)과 함께 시장을 대표</td></tr>
+        <tr><td>4</td><td>메이플 키우기</td><td>5.7</td><td>양 스토어 TOP8. 방치형 대표</td></tr>
+        <tr><td>5</td><td>운빨존많겜</td><td>9.2</td><td>구글 15→11→10위로 꾸준히 상승 중</td></tr>
+        <tr><td>6</td><td>가십하버</td><td>9.8</td><td>합성·스토리 장르 대표. 양 스토어 균형(편차 0)</td></tr>
+      </table></div>
+      <p class="note">*6개 순위표(구글·앱스토어 × 9/3, 9/17, 10/1)의 평균 순위. TOP46 밖은 47위로 계산했다.</p>
+
+      <h3>상세 순위 추이 (9/3 → 9/17 → 10/1)</h3>
+      <div class="tablewrap"><table>
+        <tr><th>게임</th><th>구글</th><th>앱스토어</th></tr>
+        <tr><td>제우스: 오만의 신</td><td>1 → 2 → 1</td><td>2 → 2 → 4</td></tr>
+        <tr><td>리니지M</td><td>2 → 3 → 5</td><td>1 → 3 → 2</td></tr>
+        <tr><td>WOS: 화이트아웃 서바이벌</td><td>4 → 4 → 4</td><td>6 → 7 → 8</td></tr>
+        <tr><td>메이플 키우기</td><td>7 → 6 → 8</td><td>4 → 4 → 5</td></tr>
+        <tr><td>운빨존많겜</td><td>15 → 11 → 10</td><td>7 → 5 → 7</td></tr>
+        <tr><td>킹샷: Kingshot</td><td>5 → 5 → 7</td><td>12 → 10 → 16</td></tr>
+        <tr><td>가십하버</td><td>10 → 9 → 11</td><td>11 → 6 → 12</td></tr>
+      </table></div>
+
+      <h3>목적별로 하나씩 더 고르면</h3>
+      <div class="tablewrap"><table>
+        <tr><th>목적</th><th>게임</th><th>근거</th></tr>
+        <tr><td>최근 신작·급변동 사례</td><td>이클립스: 더 어웨이크닝</td><td>9/17 양 스토어 1위 → 10/1 구글 2위·앱스토어 9위</td></tr>
+        <tr><td>스토어 간 격차 사례</td><td>명조: 워더링 웨이브</td><td>앱스토어 1위, 구글 22위</td></tr>
+        <tr><td>스토어 간 격차 사례</td><td>컴투스프로야구V26 / SOL: enchant</td><td>컴프야는 앱스토어 3·구글 25, SOL은 구글 9·앱스토어 20</td></tr>
+        <tr><td>이벤트로 급등한 사례</td><td>트릭컬 리바이브</td><td>구글 36 → 6위 (3주년 600뽑기 이벤트)</td></tr>
+        <tr><td>장르별 대표</td><td>가십하버 / 로얄 매치 / 라스트 워</td><td>합성·스토리 / 매치3 / 방치형 서바이벌</td></tr>
+      </table></div>
+
+      <h3>자료에서 더 찾은 분석</h3>
+      <ol>
+        <li><b>상위권은 고착돼 있다.</b> 6개 순위표 모두 TOP25에 든 게임이 17종이고, 제우스·리니지M·WOS·메이플 키우기는 6개 모두 TOP10 안이다. 순위 변동은 주로 신작과 이벤트에서 나온다.</li>
+        <li><b>특정 회사에 몰려 있다.</b> Century Games는 WOS·킹샷·테이스티 트레블 3종이 양 스토어에 모두 있다. NEXON은 앱스토어 TOP38 안에 4종(메이플 키우기·FC 온라인 M·FC 모바일·마비노기 모바일)이 있고, Com2uS는 앱스토어 TOP4에 2종(제우스·컴투스프로야구V26)이 있다.</li>
+        <li><b>플랫폼이 갈리는 게임이 있다.</b> 구글이 높은 쪽은 SOL: enchant와 열혈강호, 앱스토어가 높은 쪽은 컴투스프로야구V26과 FC 온라인 M이다. 구글/앱스토어 평균 순위 차이는 각각 18, 29, 22, 29이다.</li>
+        <li><b>하위권(13~46위)은 장르 군집이 보인다.</b> 합성·스토리(가십하버, 씨사이드 익스케이프, 테이스티 트레블, 꿈의 정원), 방치형 서바이벌(라스트 워, 라스트 Z, 뚜까펫), 포커/섯다(앱스토어 3종), 서브컬처(앱스토어 하위권).</li>
+        <li><b>신규 진입 게임은 한 번만 관찰된 경우가 많다.</b> 후더덕 서바이벌, 냥코 대전쟁, 이환, SD건담 지 제네레이션 이터널 등은 지속 여부를 알 수 없어 플레이 우선순위에 넣지 않았다.</li>
+        <li><b>지속성을 평균 순위와 같이 봐야 한다.</b> 이클립스(평균 17.8)는 TOP10 횟수가 4번으로 많지만 3시점 중 2시점에만 있고 그 사이에 순위가 급락했다. 지속 여부는 다음 스냅샷에서 확인해야 한다.</li>
+      </ol>
+
+      <h3>한계</h3>
+      <ul>
+        <li>순위만 있고 매출액·유저 수·장르는 없다. "매출 순위가 높다"고는 말할 수 있어도 "많이 플레이한다"고는 말할 수 없다.</li>
+        <li>시점이 3개뿐이라 추세 판단은 잠정적이다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="view" id="v-analysis">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>게임 분석</h2><p class="sub">매출 순위가 오른 게임 4종: 무엇이 순위를 올렸는가</p>
+      <div class="tabs" id="gtabs">
+        <button data-g="g1" class="on">트릭컬 리바이브</button>
+        <button data-g="g2">도깨비의 세계</button>
+        <button data-g="g3">승리의 여신: 니케</button>
+        <button data-g="g4">소드 X 스태프 × 화산귀환</button>
+      </div>
+
+      <!-- 트릭컬 -->
+      <div class="pane on" id="g1">
+        <h3>한 줄 정리</h3>
+        <p class="lead">3주년 업데이트(9월 24일)에 신규 사도, 600회 이상의 무료 뽑기, 출석 보상, 애니메이션·공연·카페까지 한 번에 붙으면서 구글 플레이 매출이 3위(10월 2일)까지 올랐다. 서비스 이후 최고 순위다.</p>
+
+        <h3>기본 정보</h3>
+        <table>
+          <tr><th>개발·서비스</th><td>에피드게임즈</td></tr>
+          <tr><th>장르</th><td>수집형 RPG (2023.09.27 출시)</td></tr>
+          <tr><th>특징</th><td>캐릭터와 교감하는 풀보이스 수집형, 100명이 넘는 캐릭터</td></tr>
+        </table>
+
+        <h3>순위 변화</h3>
+        <ul class="tl">
+          <li><b>9/18</b> 3주년 특별 방송, 사전예약 시작</li>
+          <li><b>9/24</b> 3주년 업데이트: 신규 엘다인 사도 비비(신성)·우이(기억), 시즌3 마무리, 테마극장 17편</li>
+          <li><b>9/27~28</b> 홍대 콜라보 카페 오픈, 애니메이션 「트릭컬 만화극장」 주 1화 공개 시작. 한국·일본 구글 플레이 매출 순위 급등</li>
+          <li><b>10/1</b> 구글 플레이 매출 4위, 일본 앱스토어 3위 (서비스 이후 최고 순위)</li>
+          <li><b>10/2</b> 구글 플레이 매출 3위. 월초 결제가 몰린 영향도 있다는 보도</li>
+          <li><b>10/3~4</b> 3주년 오케스트라 공연</li>
+        </ul>
+        <p class="note">모바일인덱스 순위표에서는 구글 36위에서 6위로 오른 구간이 확인된다.</p>
+
+        <h3>순위를 올린 요인</h3>
+        <h4>1. 무료 재화를 크게 풀어 복귀 유저를 불렀다</h4>
+        <p>업데이트 이후 총 600회 이상의 뽑기 기회를 제공했다. 15일 출석을 채우면 에르핀(첫날)과 네르(15일)를 받는다. 접속만 해도 사도 모집 티켓 30장과 취향 모집 티켓 30장을 준다. 무료 혜택이 컸던 만큼 쉬던 유저가 돌아오기 쉬웠다.</p>
+        <h4>2. 신규 사도와 서사의 마무리가 겹쳤다</h4>
+        <p>시즌3의 마무리가 같은 날 열렸고, 이야기의 중심인 엘다인 사도 2명이 함께 추가됐다. 스토리를 끝까지 보려는 유저가 신규 사도를 뽑을 이유가 생긴다. 직접 고르는 "최애 사도 선택 모집"도 추가돼서 목표 캐릭터가 있는 유저가 결제하기 쉬운 구조가 됐다.</p>
+        <h4>3. 게임 밖 이벤트로 접점을 늘렸다</h4>
+        <p>애니메이션 방영, 콜라보 카페, 오케스트라 공연이 업데이트와 같은 시기에 이어졌다. 게임을 하지 않는 시간에도 게임 이야기가 나오는 구조라 순위가 오른 시기에 맞춰 노출이 계속됐다.</p>
+        <h4>4. 월초 결제 시기와 맞물렸다</h4>
+        <p>업데이트 직후가 월초였다. 구글 3위 기록은 업데이트 효과와 월초 결제가 함께 만든 결과라는 보도가 있다.</p>
+
+        <h3>한계와 보완점</h3>
+        <ul>
+          <li>무료 뽑기 중심 이벤트라 종료 후에는 순위가 내려올 가능성이 크다. 이벤트 이후 유지 정도는 다음 순위 자료로 확인해야 한다.</li>
+          <li>상위 결제 상품의 평균 가격이 낮은 편이라(2024년 기준 5,600원, 같은 시기 리니지M 3만 6천 원) 순위를 올리려면 결제 인원이 많아야 한다. 이번 상승은 복귀 유저의 소액 결제가 모인 결과로 추정된다.</li>
+        </ul>
+
+        <h3>출처</h3>
+        <ol class="src">
+          <li><a href="https://www.gamemeca.com/en/view.php?gid=1781228" target="_blank" rel="noopener">게임메카, 3주년 효과로 구글 매출 4위</a></li>
+          <li><a href="https://www.inews24.com/view/2011286" target="_blank" rel="noopener">아이뉴스24, 구글 매출 3위 달성</a></li>
+          <li><a href="https://www.invenglobal.com/articles/26539/3rd-1st-anniversary-boost-trickcal-ranks-7th-in-korea-and-5th-in-japan-on-google-play-revenue" target="_blank" rel="noopener">인벤 글로벌, 3주년 업데이트 후 한국 7위·일본 5위</a></li>
+          <li><a href="https://www.inven.co.kr/board/party/6303/368" target="_blank" rel="noopener">트릭컬 리바이브 3주년 개발자 노트 (인벤)</a></li>
+          <li><a href="https://byline.network/2024/10/22-366/" target="_blank" rel="noopener">바이라인네트워크, 센서타워 데이터 (2024.10)</a></li>
+          <li>모바일인덱스 순위표 (데이터 분석 항목 참고)</li>
+        </ol>
+      </div>
+
+      <!-- 도깨비 -->
+      <div class="pane" id="g2">
+        <h3>한 줄 정리</h3>
+        <p class="lead">신작 MMORPG가 출시 5일 만에 구글 플레이 매출 1위(10월 13일)에 올랐고, 11월 18일 도술 시스템 개선 당일 앱스토어까지 1위가 되면서 양대 마켓 정상에 섰다. 출시 첫 30일 추정 매출은 3천만 달러(약 400억 원)다.</p>
+
+        <h3>기본 정보</h3>
+        <table>
+          <tr><th>서비스·개발</th><td>카카오게임즈 / 슈퍼캣 (「바람의나라: 연」 개발사)</td></tr>
+          <tr><th>장르</th><td>2.5D MMORPG (2D 도트 캐릭터 + 3D 배경), 2026.10.08 정식 출시</td></tr>
+          <tr><th>IP</th><td>네이버 웹소설·웹툰 「멸귀수도전」 (원작보다 약 300년 앞선 시대)</td></tr>
+          <tr><th>특징</th><td>정해진 직업 없이 도술을 조합해 전투 방식을 만든다. 문파 단위 협력 콘텐츠.</td></tr>
+        </table>
+
+        <h3>순위 변화</h3>
+        <ul class="tl">
+          <li><b>10/6~7</b> 사전 다운로드 시작, 애플 앱스토어 인기 1위</li>
+          <li><b>10/8</b> 정식 출시, 구글 플레이 인기 1위</li>
+          <li><b>10/11~12</b> 양 마켓 매출 2위</li>
+          <li><b>10/13</b> 구글 플레이 매출 1위 (제우스·리니지M을 2, 3위로 밀어냄), 앱스토어 4위</li>
+          <li><b>11/6</b> 출시 30일: 약 100만 다운로드, 추정 매출 3천만 달러 돌파 (센서타워)</li>
+          <li><b>11/18</b> 도술 시스템 개선 업데이트 당일 양대 마켓 매출 1위, 대한민국 게임대상 우수상</li>
+        </ul>
+
+        <h3>순위를 올린 요인</h3>
+        <h4>1. 낮은 진입장벽</h4>
+        <p>센서타워 자료에서 출시 30일 다운로드당 매출이 35달러로, 같은 기간 제우스(147달러)나 솔: 인챈트(101달러)보다 훨씬 낮았다. 소수 고과금 유저에 기대기보다 다운로드 수를 크게 확보하고 폭넓은 이용자층이 결제하는 구조였다는 해석이다.</p>
+        <h4>2. 도술 조합이라는 차별점</h4>
+        <p>직업 대신 도술을 조합해 전투 방식을 만드는 구조가 기존 MMORPG와 다른 점이다. 광고도 세계관과 스토리를 앞세워 사전예약으로 이어지게 했다.</p>
+        <h4>3. 출시 전 화제 만들기</h4>
+        <p>사전 다운로드 단계에서 앱스토어 인기 1위, 출시일에 구글 인기 1위를 기록했다. 다운로드 기준 인기 순위에 이어 매출 순위에서도 곧바로 성과를 냈다.</p>
+        <h4>4. 편의성 업데이트가 매출을 다시 끌어올렸다</h4>
+        <p>11월 18일 도술 강화 초기화, 돌파 교체 기능과, 장비·축복·도술 돌파에 천장 시스템을 넣었다. 회사는 진행 편의성을 높이고 이용자 부담을 줄인 업데이트에 대한 만족이 매출 상승으로 이어졌다고 설명했다. 같은 날 게임대상 수상 소식까지 겹쳤다.</p>
+
+        <h3>한계와 보완점</h3>
+        <ul>
+          <li>양대 마켓 1위의 원인을 업데이트 하나로 단정하기는 어렵다. 게임대상 수상과 시점이 같고, 회사 설명 외에 독립된 분석은 아직 찾지 못했다.</li>
+          <li>다운로드당 매출이 낮은 것은 폭넓은 유저층의 증거이지만, 반대로 장기 결제 규모가 얼마나 유지될지는 다음 달 자료로 확인해야 한다.</li>
+        </ul>
+
+        <h3>출처</h3>
+        <ol class="src">
+          <li><a href="https://news.mtn.co.kr/news-detail/2026101309100614158" target="_blank" rel="noopener">머니투데이방송, 출시 닷새 만에 구글 매출 1위</a></li>
+          <li><a href="https://www.gamemeca.com/en/view.php?gid=1781623" target="_blank" rel="noopener">게임메카, 양대 마켓 매출 2위 (2026.10.12)</a></li>
+          <li><a href="https://www.ddaily.co.kr/page/view/2026101309492376920" target="_blank" rel="noopener">디지털데일리, 구글 매출 1위 (2026.10.13)</a></li>
+          <li><a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1438840" target="_blank" rel="noopener">연합뉴스, 센서타워 보고서 (2026.11.13)</a></li>
+          <li><a href="https://www.invenglobal.com/articles/28791/the-world-of-dokkaebi-ranks-no-1-in-revenue-across-both-major-app-markets" target="_blank" rel="noopener">인벤 글로벌, 양대 마켓 매출 1위 (2026.11.18)</a></li>
+          <li><a href="https://www.wikitree.co.kr/articles/1176115" target="_blank" rel="noopener">위키트리, 도술 시스템 개선 당일 앱스토어도 1위</a></li>
+        </ol>
+      </div>
+
+      <!-- 니케 -->
+      <div class="pane" id="g3">
+        <h3>한 줄 정리</h3>
+        <p class="lead">핵심 원인은 10월 29일의 서비스 4주년 대규모 업데이트다. 메인 스토리 49·50챕터, 신규 SSR 3종, 풀 보이스 스토리 이벤트, 한정 코스튬이 한꺼번에 공개됐고, 한국 애플 앱스토어 매출 1위, 일본 구글 플레이 1위까지 올랐다.</p>
+
+        <h3>업데이트 타임라인</h3>
+        <ul class="tl">
+          <li><b>10/24~25</b> 4주년 특별 방송에서 방주 이야기 마무리 방향 공개</li>
+          <li><b>10/29</b> 4주년 업데이트 적용. 한국 애플 앱스토어 매출 1위, 일본·대만 2위</li>
+          <li><b>10/30</b> 한국·대만 앱스토어 1위 유지, 일본 앱스토어는 41위에서 4위로 상승. 구글 플레이 한국 6위</li>
+          <li><b>11/2</b> 구글 플레이 한국 3위, 일본 1위, 대만 5위</li>
+          <li><b>11/3</b> 구글 플레이 한국 일간 4위. 10월 5주차 3사 통합 주간 순위는 37계단 상승한 7위</li>
+        </ul>
+        <div class="tablewrap"><table>
+          <tr><th>시점</th><th>시장·스토어</th><th>순위</th></tr>
+          <tr><td>10/29</td><td>한국 애플</td><td>1위 (3.5주년 이후 6개월 만의 실시간 1위)</td></tr>
+          <tr><td>10/29</td><td>일본·대만 애플</td><td>각 2위</td></tr>
+          <tr><td>10/30</td><td>한국 구글 / 한국 애플</td><td>6위 / 1위</td></tr>
+          <tr><td>10/30</td><td>일본 구글·애플</td><td>각 4위</td></tr>
+          <tr><td>11/2</td><td>구글 플레이 한국·일본·대만</td><td>3위 · 1위 · 5위</td></tr>
+        </table></div>
+        <p class="note">순위는 보도된 시점의 값이다. 과제에서 말한 "35위 → 5위"와 정확히 일치하는 공개 보도는 찾지 못했고, 위 표는 확인된 수치만 적었다.</p>
+
+        <h3>상승 원인</h3>
+        <h4>1. 서사의 클라이맥스</h4>
+        <p>서비스 초기부터 이어진 방주 서사를 매듭짓는 49·50챕터가 추가됐다. 오래 한 유저일수록 결말을 보려는 동기가 크고, 스토리 진행에 필요한 전력 강화가 결제로 이어진다.</p>
+        <h4>2. 신규 SSR과 한정 모집</h4>
+        <p>마리안: 퀸, 홍련: 신살 등이 특수 모집으로 나왔다. 마리안은 스토리의 핵심 인물이라 서사 몰입과 수집 욕구가 겹친다. 특수 모집은 11월 19일까지로 기간이 한정돼 구매 시점을 앞당겼다.</p>
+        <h4>3. 풀 보이스 이벤트와 한정 코스튬</h4>
+        <p>새 애니메이션을 포함한 이벤트 「MARIA-n」과 코스튬 4종이 공개됐다. 일부는 유료 뽑기 상품으로 제공돼 매출에 직접 기여했을 가능성이 크다.</p>
+        <h4>4. 복귀·신규 유저 유입 장치</h4>
+        <p>매일 1회 무료 특수 모집, 접속만 해도 SSR 지급, 14일 출석 보상이 마련됐다. 쉬던 유저가 돌아오고, 돌아온 유저가 한정 상품을 사는 흐름이다.</p>
+        <h4>5. 글로벌 동시 마케팅</h4>
+        <p>서울·뉴욕·LA·도쿄 등에서 옥외광고와 오프라인 행사가 진행됐고, 한국·일본·대만·북미에서 동시에 업데이트됐다.</p>
+        <h4>6. 스토어 집계 시차</h4>
+        <p>애플 앱스토어는 실시간, 구글 플레이는 약 3~4일 지연 반영된다. 그래서 29일에는 앱스토어가 먼저 1위에 올랐고 구글은 며칠에 걸쳐 따라 올라왔다. 하위권에서 한꺼번에 뛴 것처럼 보이는 부분은 이 시차의 영향이 크다.</p>
+
+        <h3>반복되는 패턴인가</h3>
+        <div class="tablewrap"><table>
+          <tr><th>시기</th><th>계기</th><th>결과</th></tr>
+          <tr><td>2024.11</td><td>2주년 업데이트</td><td>한국·대만 앱스토어 매출 1위</td></tr>
+          <tr><td>2025.11</td><td>3주년 업데이트</td><td>일본 앱스토어 2위, 국내 한때 1위</td></tr>
+          <tr><td>2026.4</td><td>3.5주년 업데이트</td><td>한국·일본 구글 플레이 1위 동시 달성</td></tr>
+          <tr><td>2026.10</td><td>4주년 업데이트</td><td>한국 앱스토어 1위, 일본 구글 1위</td></tr>
+        </table></div>
+        <p>대규모 업데이트 때마다 순위가 급등하고 이후 완만히 내려오는 이벤트 주도형 매출 곡선이 4년째 반복된다.</p>
+
+        <h3>한계와 변수</h3>
+        <ul>
+          <li>이벤트 중심 매출이라 특수 모집이 끝나는 11월 19일 이후 순위는 내려올 가능성이 높다.</li>
+          <li>11월 5일 신규 니케와 코스튬 업데이트가 예정돼 있어 순위 유지에 도움이 될 수 있다.</li>
+          <li>일본에서는 같은 시기 주년 이벤트를 연 경쟁작이 1위를 차지한 것으로 보인다.</li>
+        </ul>
+
+        <h3>출처</h3>
+        <ol class="src">
+          <li><a href="https://zdnet.co.kr/view/?no=20261029174322" target="_blank" rel="noopener">ZDNet Korea, 4주년 업데이트 직후 국내 앱스토어 매출 1위 (2026.10.29)</a></li>
+          <li><a href="https://zdnet.co.kr/view/?no=20261102094333" target="_blank" rel="noopener">ZDNet Korea, 4주년 효과로 매출 순위 급등 (2026.11.02)</a></li>
+          <li><a href="https://www.thisisgame.com/articles/431623" target="_blank" rel="noopener">디스이즈게임, 4주년으로 국내 매출 1위</a></li>
+          <li><a href="https://www.techm.kr/news/articleView.html?idxno=156705" target="_blank" rel="noopener">테크M, 한국·대만 앱스토어 매출 정상 (2026.10.30)</a></li>
+          <li><a href="https://www.gametoc.co.kr/news/articleView.html?idxno=112622" target="_blank" rel="noopener">게임톡, 스토리만 봐도 매출 오를 만하네</a></li>
+          <li><a href="https://www.gamevu.co.kr/news/articleView.html?idxno=61997" target="_blank" rel="noopener">게임뷰, 10월 매출 정상 외 주간 순위</a></li>
+          <li><a href="https://www.xportsnews.com/article/2212863" target="_blank" rel="noopener">엑스포츠뉴스, 4주년 대규모 업데이트 상세</a></li>
+          <li><a href="https://www.betanews.net/article/view/beta202611020005" target="_blank" rel="noopener">베타뉴스, 주간 모바일 순위</a></li>
+          <li><a href="https://www.hankyung.com/article/202604279738g" target="_blank" rel="noopener">한경, 3.5주년 업데이트 후 한일 구글 플레이 1위</a></li>
+        </ol>
+      </div>
+
+      <!-- 소드 X 스태프 -->
+      <div class="pane" id="g4">
+        <h3>한 줄 정리</h3>
+        <p class="lead">방치형 RPG에 무협 웹툰 「화산귀환」 IP를 얹은 콜라보(11월 11일~12월 1일)가 어떤 재미를 만들고 어디서 이탈이 생길 수 있는지 공개 자료로 정리했다. 한국 출시(11월 4일) 일주일 뒤 바로 열린 콜라보다.</p>
+
+        <h3>게임 한눈에 보기</h3>
+        <table>
+          <tr><th>개발</th><td>볼트레이 게임즈</td></tr>
+          <tr><th>장르</th><td>세미 방치형 RPG, 가챠. 칸스타인 대륙을 무대로 그리드 위 자동전투가 진행되고, 전투력 기준치를 넘기면 다음 지역이 열린다.</td></tr>
+          <tr><th>직업·스킬</th><td>검 2계열, 지팡이 2계열(재전직 가능). 스킬 200종 이상, 바람·불·물·빛 원소.</td></tr>
+          <tr><th>방치 보상</th><td>수레 최대 36시간 누적, 침대 경험치</td></tr>
+          <tr><th>국내 출시 성과</th><td>앱스토어 인기 1위, 구글 플레이 매출 20위</td></tr>
+        </table>
+        <p>핵심 루프는 <b>탐험 → 자동전투 → 방치 보상 → 성장(스킬·유물·동료) → 새 지역 개방</b>의 순환이다. 콜라보 콘텐츠는 성장과 꾸미기 단계에 붙는다.</p>
+
+        <h3>콜라보 콘텐츠</h3>
+        <ul>
+          <li><b>화산파 동료 5인:</b> 청명, 백천, 유이설, 윤종(7일 출석 무료), 조걸</li>
+          <li><b>한정 코스튬:</b> 청명·백천·유이설 무복과 헤어, 매화 머리 장식(이벤트 보상)</li>
+          <li><b>원작 모티브 아이템:</b> 매화검, 암향백매, 매화 문장 방패, 화산파 검술 스킬</li>
+          <li><b>하우징:</b> 매화나무·화산 봉우리 테마 스킨, 화산파 5인이 집에 무작위로 방문</li>
+          <li><b>이벤트:</b> 화산파 스토리 스테이지, 3매치 퍼즐 스테이지, 이모트 16종</li>
+          <li><b>팬아트 공모전:</b> 총 1,000만 원 규모, 대상은 콜라보 전용 금 2돈 골드바</li>
+        </ul>
+
+        <h3>재미요소 분석 (MDA)</h3>
+        <h4>1. 원작 속 인물이 내 공간에 찾아온다</h4>
+        <p>메커닉은 하우징 무작위 방문이다. 접속할 때마다 "오늘은 누가 와 있을까"를 확인하게 되고, 전투력과 무관한 순수 IP 경험이 된다. 방치형의 약점인 "들어와도 할 게 없다"를 캐릭터의 존재감으로 메운다.</p>
+        <h4>2. 무협 IP와 판타지 직업의 교차</h4>
+        <p>시작 선택이 검이냐 지팡이냐라서 매화검과 검술 스킬이 검 계열 플레이어에게 자연스럽게 녹아든다. 스킬 강화가 스킬이 아니라 슬롯에 붙는 구조라 새 스킬을 꽂아도 기존 투자가 날아가지 않아 실험 비용이 낮다.</p>
+        <h4>3. 문턱 낮은 진입: 무료 동료와 출석 보상</h4>
+        <p>윤종은 7일 출석만으로 받는다. 원작 팬이 가챠 부담 없이 들어와 일주일의 접속 습관을 만들도록 짜여 있다. 콜라보로 들어온 유저는 게임 숙련도가 낮은 편이라 첫 주 보상으로 초기 이탈 구간을 넘기게 하는 설계다.</p>
+        <h4>4. 방치 루프 속 손맛: 3매치 퍼즐과 스토리</h4>
+        <p>자동으로 흘러가는 본편 전투 사이에 손으로 푸는 퍼즐을 끼워 리듬을 바꾼다. 장르가 다른 미니게임이라 전투력 격차와 무관하게 누구나 참여할 수 있고, 스토리 스테이지는 원작을 모르는 기존 유저에게 인물을 소개한다.</p>
+        <h4>5. 나를 꾸미고 남에게 보여주기</h4>
+        <p>이 게임은 출시 전부터 캐릭터 커스터마이징 이벤트를 열 만큼 꾸미기를 앞세웠다. 전투 성능과 분리된 꾸미기는 과금 격차의 영향을 덜 받는다. 팬아트 공모전은 그 표현 욕구를 게임 밖 커뮤니티로 확장한다.</p>
+
+        <h3>아쉬운 점과 리스크</h3>
+        <ul>
+          <li><b>가챠 중심 성장:</b> 스킬·유물·펫이 모두 소환으로 성장하고 고과금 유저가 PvP 순위를 장악한다는 리뷰가 있다. 콜라보로 들어온 라이트 유저가 이 격차를 체감하는 시점이 이탈 지점이 될 수 있다.</li>
+          <li><b>콜라보 종료 후 공백:</b> 기간이 3주로 짧다. 12월 1일 이후 IP 팬을 붙잡을 장치(상시 동료로 남는지, 재복각 여부)는 공개 자료로 확인되지 않는다.</li>
+          <li><b>장비 운 의존:</b> 랜덤 부옵션과 하루 4회 던전 제한 때문에 좋은 장비를 얻기 어렵다는 평가가 있다.</li>
+          <li><b>톤 충돌 가능성:</b> 거칠고 유쾌한 무협 원작과 "힐링" 판타지 게임의 결이 다르다. 청명 특유의 성격이 대사와 연출에서 얼마나 살아나는지가 팬 만족을 가를 지점이다.</li>
+        </ul>
+
+        <h3>QA 관점 체크포인트</h3>
+        <p class="note">콜라보 이벤트는 기간·보상·랜덤 요소가 겹쳐 결함이 나기 쉬운 구간이라, 확인할 항목을 정리했다.</p>
+        <div class="tablewrap"><table>
+          <tr><th>영역</th><th>체크 항목</th><th>기대 결과</th></tr>
+          <tr><td>기간</td><td>11.11 시작 / 12.01 종료 시점에 이벤트 UI가 정확히 열리고 닫히는가</td><td>서버 시간 기준 경계에서 노출·종료, 종료 후 미수령 보상 처리 안내</td></tr>
+          <tr><td>출석</td><td>7일 출석 시 윤종 지급</td><td>중간에 하루 빠져도 누적 7일로 지급되는지 규칙이 명확히 표기됨</td></tr>
+          <tr><td>출석</td><td>콜라보 종료 직전 시작한 유저의 출석 완료 가능 여부</td><td>마감 전 최소 7일 확보 또는 안내 문구</td></tr>
+          <tr><td>하우징</td><td>화산파 5인 무작위 방문</td><td>5인 모두 방문 가능, 미보유 동료도 방문하는지 일관된 규칙</td></tr>
+          <tr><td>코스튬</td><td>무복·헤어 스킨 착용 시 클리핑</td><td>커스텀 체형·무기·모자와 겹쳐도 메시 뚫림 없음</td></tr>
+          <tr><td>스킬</td><td>화산파 검술 스킬을 강화된 슬롯에 장착</td><td>슬롯 레벨이 그대로 적용되어 수치 표기와 실제 피해가 일치</td></tr>
+          <tr><td>직업</td><td>지팡이 계열에서 매화검 사용 제한</td><td>장착 불가 시 사유 표기, 재전직 후 상태 유지</td></tr>
+          <tr><td>퍼즐</td><td>3매치 퍼즐 보상 반복 수령</td><td>일일·총 수령 횟수 제한이 서버와 UI에서 일치</td></tr>
+          <tr><td>이모트</td><td>콜라보 이모트 16종 채팅 노출</td><td>종료 후에도 보유 이모트 사용 가능 여부가 공지와 일치</td></tr>
+          <tr><td>텍스트</td><td>원작 고유 명칭 표기</td><td>청명·백천·유이설·윤종·조걸, 매화검 등 오탈자·번역 혼선 없음</td></tr>
+        </table></div>
+
+        <h3>출처</h3>
+        <ol class="src">
+          <li><a href="https://www.invenglobal.com/articles/28440/sword-x-staff-officially-launches-collaboration-with-webtoon-return-of-the-blossoming-blade" target="_blank" rel="noopener">Inven Global, 화산귀환 콜라보 정식 오픈</a></li>
+          <li><a href="https://www.gamemeca.com/en/view.php?gid=1782479" target="_blank" rel="noopener">게임메카, 11월 4일 출시 확정</a></li>
+          <li><a href="https://apps.apple.com/us/app/6751270546" target="_blank" rel="noopener">App Store, Sword x Staff</a></li>
+          <li><a href="https://allthings.how/?p=29402" target="_blank" rel="noopener">All Things How, 시스템 가이드</a></li>
+          <li><a href="https://www.prydwen.gg/sword-x-staff/guides/beginner-guide" target="_blank" rel="noopener">Prydwen, Beginner Guide</a></li>
+          <li><a href="https://www.playnforge.com/?p=49975" target="_blank" rel="noopener">Play N Forge, Sword x Staff Review</a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="view" id="v-plan">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>게임 기획서</h2>
+      <p class="sub">윈터 홈 캘린더: 메이플스토리 시즌 한정 홈 테마 기획</p>
+      <p>메이플스토리 캐시샵에서 판매하는 시즌 한정 꾸미기 상품 기획서다. 4주 동안 매주 목요일 홈이 한 겹씩 완성되는 구조이고, 이슈 배경, 기획 의도, 4주 변화, 판매 규칙, 해금 오류 처리, 가격 순서로 구성했다. 해금 지연 같은 상황을 직접 눌러 볼 수 있는 데모가 들어 있다.</p>
+      <p style="margin-top:12px"><a class="btn" href="plan/" target="_blank" rel="noopener">기획서 새 창으로 열기</a></p>
+      <div class="gamebox" style="background:#fff"><iframe title="윈터 홈 캘린더 기획서" src="plan/" style="aspect-ratio:auto;height:900px" loading="lazy"></iframe></div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="view" id="v-game">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>검은 면죄 (Black Absolution) — 간단한 게임 만들기</h2>
+      <p class="sub">2026.12.03</p>
+
+      <p><a class="btn" href="game/" target="_blank" rel="noopener">게임 열기 (새 창)</a>
+         <a class="btn ghost" href="#game-embed" id="showEmbed">이 페이지에서 바로 해 보기</a></p>
+      <div class="gamebox" id="embedBox" hidden><iframe title="검은 면죄" data-src="game/" allowfullscreen></iframe></div>
+
+      <h3>콘텐츠 개발하면서 깨달은 점</h3>
+      <ul>
+        <li>재미는 기획서가 아니라 직접 플레이해 본 프로토타입에서 확인된다.</li>
+        <li>핵심 규칙 하나(덱이 곧 체력)가 단단하면 유물·상점·2막 같은 콘텐츠를 계속 얹을 수 있다.</li>
+        <li>플레이어는 숫자보다 연출로 이해하고, 자동화 테스트는 콘텐츠를 늘릴 때 기존 기능을 지켜 주는 안전망이다.</li>
+      </ul>
+
+      <h3>장르</h3>
+      <p>웹 브라우저에서 바로 실행되는 <b>로그라이크 덱빌딩</b> 게임이다. 턴제 카드 전투와 갈림길 지도로 덱을 키우며, 1막 들판과 2막 타락한 대성당을 지나 보스 2명을 상대한다.</p>
+
+      <h3>목적</h3>
+      <p>한 학기 동안 혼자 기획부터 출시까지 완결된 웹 게임을 만드는 것이 목적이다. 설치 없이 HTML 파일 하나로 누구나 처음부터 진엔딩까지 플레이할 수 있게 하고, 자동화 테스트로 검증하는 개발 과정까지 포트폴리오로 남긴다.</p>
+
+      <h3>왜 이 게임을 만들어야만 하는가</h3>
+      <p>기존 덱빌딩 게임은 체력과 덱이 따로 논다. 이 게임은 피해를 받으면 카드가 오염된 면으로 뒤집히는 "덱이 곧 체력" 구조로, 카드를 쓰는 선택이 곧 생존의 선택이 된다. '타락해 가는 성기사'라는 이야기를 설명 없이 규칙 자체로 체험하게 하는 것이 이 게임만의 이유다.</p>
+
+      <h3>주요 기능과 핵심 구현</h3>
+      <p>양면 카드 전투, 신성–오염 게이지, 갈림길 지도, 유물·상점·이벤트, 2막 기믹과 3페이즈 보스를 구현했다. TypeScript로 게임 규칙과 화면을 분리했고, 그림과 음악 16곡까지 모두 코드로 생성해 HTML 파일 하나에 담았다. 단위 테스트 299개와 E2E 19개 스위트로 매 변경을 검증했다.</p>
+
+      <h3>진행하면서 어려웠던 점</h3>
+      <p>첫 구상이 기존 게임과 너무 비슷해 "덱이 곧 체력"으로 갈아엎었고, 2막은 시뮬레이션 클리어율 0~8%에서 23~41%로 다시 맞춰야 했다. 코드로 만든 그림·음악은 인위적이라는 피드백에 화풍과 음색을 여러 번 고쳤고, 기믹 문구가 너무 빨리 지나가 플레이어가 혼란을 겪는 문제도 연출로 해결했다.</p>
+    </div>
+  </section>
+
+</main>
+<footer>안현민 · hyeonmin.vercel.app</footer>
+
+<script>
+(function(){
+  var ids = ['event','data','analysis','plan','game'];
+  function route(){
+    var h = (location.hash || '').replace('#','');
+    var id = ids.indexOf(h) >= 0 ? h : 'home';
+    document.querySelectorAll('.view').forEach(function(v){ v.classList.toggle('on', v.id === 'v-' + id); });
+    var t = id === 'home' ? '안현민 | 취업 준비 자료' : document.querySelector('#v-' + id + ' h2').textContent + ' | 안현민';
+    document.title = t; window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', route); route();
+
+  document.querySelectorAll('#gtabs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('#gtabs button').forEach(function(x){ x.classList.toggle('on', x === b); });
+      document.querySelectorAll('#v-analysis .pane').forEach(function(p){ p.classList.toggle('on', p.id === b.getAttribute('data-g')); });
+    });
+  });
+
+  document.getElementById('showEmbed').addEventListener('click', function(e){
+    e.preventDefault();
+    var box = document.getElementById('embedBox'), f = box.querySelector('iframe');
+    if(!f.src){ f.src = f.getAttribute('data-src'); }
+    box.hidden = false; box.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+})();
+</script>
+</body>
+</html>
