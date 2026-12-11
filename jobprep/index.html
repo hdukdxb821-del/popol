@@ -94,6 +94,7 @@
     <ul class="cards">
       <li><a class="card" href="#study"><div class="thumb"><img src="thumbs/study.jpg" alt="공부 기록 미리보기"></div><div class="info"><span class="no">1</span><span class="name">공부 기록</span><span class="desc">『모바일 게임기획의 모든 것』 목차별 정리</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#event"><div class="thumb"><img src="thumbs/event.jpg" alt="이벤트 기획 미리보기"></div><div class="info"><span class="no">2</span><span class="name">이벤트 기획</span><span class="desc">메이플스토리 근본이즘 시즌 이벤트 기획서</span><span class="go">자세히 보기 →</span></div></a></li>
+      <li><a class="card" href="#play"><div class="thumb"><img src="thumbs/play.jpg" alt="게임 플레이 이력 미리보기"></div><div class="info"><span class="no">3</span><span class="name">게임 플레이 이력</span><span class="desc">롤·오버워치 마스터 등 직접 플레이한 게임</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#data"><div class="thumb"><img src="thumbs/data.jpg" alt="데이터 분석 미리보기"></div><div class="info"><span class="no">4</span><span class="name">데이터 분석</span><span class="desc">모바일인덱스 매출 순위로 보는 플레이 우선순위</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#analysis"><div class="thumb"><img src="thumbs/analysis.jpg" alt="게임 분석 미리보기"></div><div class="info"><span class="no">5</span><span class="name">게임 분석</span><span class="desc">트릭컬·도깨비의 세계·니케·소드 X 스태프</span><span class="go">자세히 보기 →</span></div></a></li>
       <li><a class="card" href="#plan"><div class="thumb"><img src="thumbs/plan.jpg" alt="게임 기획서 미리보기"></div><div class="info"><span class="no">6</span><span class="name">게임 기획서</span><span class="desc">윈터 홈 캘린더 (메이플스토리 시즌 상품)</span><span class="go">자세히 보기 →</span></div></a></li>
@@ -263,7 +264,29 @@
   </section>
 
   <!-- 3 -->
-<!-- 4 -->
+  <section class="view" id="v-play">
+    <a class="back" href="#">← 목록</a>
+    <div class="doc">
+      <h2>게임 플레이 이력</h2>
+      <p class="sub">직접 플레이한 게임</p>
+      <div class="tablewrap"><table>
+        <tr><th>게임</th><th>장르</th><th>개발사</th><th>기간</th><th>수준·기록</th></tr>
+        <tr><td>리그 오브 레전드</td><td>MOBA (5대5 팀 전략)</td><td>라이엇 게임즈</td><td>2014 ~ 현재</td><td>마스터</td></tr>
+        <tr><td>오버워치</td><td>팀 기반 FPS</td><td>블리자드</td><td>2016 ~ 현재</td><td>마스터</td></tr>
+        <tr><td>이터널 리턴</td><td>배틀로얄 + MOBA</td><td>님블뉴런</td><td>2025.08 ~ 현재</td><td>미스릴</td></tr>
+        <tr><td>테일즈런너</td><td>레이싱 액션</td><td>라운드원스튜디오</td><td>2025.07 ~ 2025.11</td><td>티어 없음</td></tr>
+        <tr><td>전략적 팀 전투 (롤토체스)</td><td>오토 배틀러</td><td>라이엇 게임즈</td><td>-</td><td>-</td></tr>
+        <tr><td>로스트아크</td><td>MMORPG</td><td>스마일게이트 RPG</td><td>-</td><td>-</td></tr>
+        <tr><td>메이플스토리</td><td>MMORPG</td><td>넥슨</td><td>-</td><td>-</td></tr>
+        <tr><td>할로우 나이트</td><td>메트로배니아</td><td>Team Cherry</td><td>-</td><td>-</td></tr>
+        <tr><td>할로우 나이트: 실크송</td><td>메트로배니아</td><td>Team Cherry</td><td>-</td><td>-</td></tr>
+        <tr><td>스타듀 밸리</td><td>농장 시뮬레이션</td><td>ConcernedApe</td><td>-</td><td>-</td></tr>
+        <tr><td>슬레이 더 스파이어 2</td><td>로그라이크 덱빌딩</td><td>Mega Crit</td><td>-</td><td>-</td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- 4 -->
   <section class="view" id="v-data">
     <a class="back" href="#">← 목록</a>
     <div class="doc">
@@ -630,7 +653,7 @@
 
 <script>
 (function(){
-  var ids = ['study','event','data','analysis','plan','game'];
+  var ids = ['study','event','play','data','analysis','plan','game'];
   function route(){
     var h = (location.hash || '').replace('#','');
     var id = ids.indexOf(h) >= 0 ? h : 'home';
